@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sustituye TU-DOMINIO por la URL final al publicar (ver README.md).
+Sitemap: https://TU-DOMINIO/sitemap.xml

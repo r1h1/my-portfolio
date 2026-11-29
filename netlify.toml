@@ -1,0 +1,5 @@
+# Sitio estático: sin build. Netlify publica la carpeta tal cual.
+# Las cabeceras de seguridad (CSP, HSTS, etc.) están en _headers.
+# 404.html se sirve automáticamente para rutas inexistentes.
+[build]
+  publish = "."
