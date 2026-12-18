@@ -7,6 +7,11 @@ Portafolio personal: **Software Engineering · QA Automation · AI Engineering**
 - Imágenes WebP con respaldo JPEG, carga diferida y CSP estricta.
 - Listo para Netlify (`_headers`, `netlify.toml`, páginas `404.html` y `500.html`).
 
+## Editar y publicar
+
+- Se edita `src/*.html`, `css/styles.css` y `js/*.js`.
+- Antes de subir: `node tools/build.mjs` (genera `index.html`, `404.html`, `500.html`, `*.min.css` y `*.min.js`) y sube el `?v=N` en `src/index.html`.
+
 ## Ver localmente
 
 ```bash

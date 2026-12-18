@@ -1,4 +1,5 @@
-# Sitio estático: sin build. Netlify publica la carpeta tal cual.
+# Sitio estático: Netlify publica la carpeta tal cual (sin build en Netlify).
+# Antes de subir cambios: node tools/build.mjs (minifica src/*.html, css y js).
 # Las cabeceras de seguridad (CSP, HSTS, etc.) están en _headers.
 # 404.html se sirve automáticamente para rutas inexistentes.
 [build]

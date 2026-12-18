@@ -14,24 +14,22 @@ window.DR = {
   /* ---------- Textos fijos de la interfaz ---------- */
   i18n: {
     es: {
-      "meta.title": "Daniel Rivas — Automatizaciones con IA, apps y sistemas para tu negocio",
+      "meta.title": "Daniel Rivas — Automatización con IA, apps y sistemas para empresas",
       "meta.desc": "Automatizo el trabajo repetitivo de tu empresa con agentes de IA (Claude) y construyo apps, páginas web y sistemas a medida. Precio cerrado. Guatemala · Remoto.",
       "nav.process": "Proceso",
       "nav.faq": "Preguntas",
       "hero.role": "Automatizaciones con IA, apps y sistemas para tu negocio",
-      "services.lead": "Precios de referencia. Después de conversar te confirmo un precio cerrado, sin cobros sorpresa.",
+      "services.lead": "Precios de referencia. Después de conversar te confirmo un precio cerrado por escrito.",
       "services.from": "Desde",
       "services.time": "Entrega",
       "services.month": "/ mes",
       "services.monthly": "Mensualidad desde",
       "services.pilot": "Piloto desde",
-      "services.featured": "Lo más pedido · IA para empresas",
-      "services.cases": "Lo que puede hacer en tu empresa",
       "wa.pkg": "Hola Daniel, vi tu portafolio y me interesa: ",
       "wa.pkgEnd": ". ¿Me das más información?",
       "projects.privateOwn": "Código privado",
-      "process.kicker": "Cómo trabajamos",
-      "process.title": "De la idea a la entrega en 4 pasos",
+      "process.kicker": "Proceso",
+      "process.title": "Cómo trabajamos",
       "faq.kicker": "Preguntas frecuentes",
       "faq.title": "Lo que más me preguntan",
       "projects.active": "personas activas",
@@ -42,38 +40,26 @@ window.DR = {
       "nav.label": "Navegación principal",
       "nav.about": "Sobre mí",
       "nav.services": "Servicios",
-      "nav.projects": "Proyectos",
+      "nav.projects": "Casos",
       "nav.experience": "Experiencia",
       "nav.contact": "Contacto",
       "nav.menu": "Menú",
       "nav.lang": "Idioma",
       "cta.talk": "Hablemos",
 
-      "hero.loc": "Guatemala · Remoto",
-      "hero.lead": "Pongo a trabajar agentes de IA con Claude en las tareas que hoy le quitan horas a tu equipo, y construyo la app, la página o el sistema que tu negocio necesita, de principio a fin.",
-      "hero.sub": "Precio cerrado antes de empezar, avances que puedes probar cada semana, una persona revisa lo importante y el código queda a tu nombre.",
+      "hero.loc": "Ingeniero de software · Guatemala",
+      "hero.lead": "Llevo más de 6 años en salud, fintech y banca. Todos los días trabajo con agentes de IA sobre Claude; ahora los pongo a trabajar en tu empresa, junto con la app, la página o el sistema que haga falta.",
+      "hero.sub": "Precio cerrado antes de empezar · avances que pruebas cada semana · el código queda a tu nombre.",
       "hero.cta1": "Cotizar por WhatsApp",
-      "hero.cta2": "Ver servicios y precios",
-      "hero.cv": "Descargar CV",
-      "hero.areas": "Áreas principales",
-      "area.sw": "Apps y páginas web",
-      "area.qa": "Sistemas para negocios",
-      "area.ai": "Agentes y flujos con IA",
-      "hero.hobbies": "Fuera del código",
-      "hobby.create": "Crear cosas",
-      "hobby.travel": "Viajar",
-      "hobby.run": "Correr",
-      "hobby.gym": "Ejercicio y gym",
-      "hobby.note": "No puedo vivir sin café ni música.",
+      "hero.cta2": "Ver casos reales",
 
-      "proof.years": "años de experiencia en tecnología",
-      "proof.users": "personas activas en TatoCine",
-      "proof.pipeline": "agentes en mi pipeline de QA",
-      "proof.paper": "menos procesos en papel (Productos B&B)",
+      "proof.years": "años en salud, fintech y banca",
+      "proof.users": "personas usan TatoCine",
+      "proof.pipeline": "agentes de QA que uso a diario",
 
       "about.kicker": "Sobre mí",
-      "about.title": "Construyo, verifico y automatizo.",
-      "about.text": "Ingeniero en sistemas con más de 6 años en tecnología, en Healthtech, Fintech y banca. Uso Claude todos los días en mi trabajo: con él armé un equipo de 12 agentes que prueba software de punta a punta. Eso mismo lo llevo a empresas, junto con apps, páginas y sistemas completos que diseño, programo, pruebo y publico, siempre con revisión humana.",
+      "about.title": "Vengo de QA, y se nota en lo que entrego.",
+      "about.text": "Soy ingeniero en sistemas y llevo más de 6 años en tecnología, buena parte probando software ajeno en salud, fintech y banca. Por eso entrego con pruebas automáticas y con evidencia, no con un «ya quedó». Hoy uso Claude a diario: con él armé un equipo de 12 agentes que prueba software de punta a punta, y ese mismo método es el que llevo a tu empresa.",
       "about.sectors": "Sectores",
       "about.sectorsVal": "Healthtech · Fintech · Banca · Industria",
       "about.langs": "Idiomas",
@@ -84,7 +70,7 @@ window.DR = {
 
 
       "services.kicker": "Servicios y precios",
-      "services.title": "Qué puedo hacer por tu negocio",
+      "services.title": "Qué puedo hacer por tu empresa",
       "services.cta": "Cotizar este servicio",
 
       "pipe.kicker": "Solución destacada",
@@ -102,7 +88,7 @@ window.DR = {
       "pipe.human": "Decisión humana",
 
       "projects.kicker": "Casos reales",
-      "projects.title": "Proyectos que he construido",
+      "projects.title": "Lo que he construido",
       "projects.case": "Caso de éxito",
       "projects.sold": "Vendido a cliente",
       "projects.private": "Código privado del cliente",
@@ -128,8 +114,8 @@ window.DR = {
       "status.inprogress": "En curso",
 
       "contact.kicker": "Contacto",
-      "contact.title": "¿Empezamos tu proyecto?",
-      "contact.lead": "Cuéntame qué necesitas y te respondo con los siguientes pasos y un precio de referencia.",
+      "contact.title": "Cuéntame qué te quita tiempo",
+      "contact.lead": "Escríbeme por WhatsApp o correo. Te respondo yo, normalmente el mismo día, con los siguientes pasos y un precio de referencia.",
       "contact.wa": "Escribir por WhatsApp",
       "contact.mail": "Enviar correo",
       "contact.cv": "Descargar CV",
@@ -137,28 +123,54 @@ window.DR = {
       "wa.msg": "Hola Daniel, vi tu portafolio y me gustaría hablar sobre",
       "wa.general": "un proyecto.",
       "mail.subject": "Proyecto desde tu portafolio",
-      "top": "Volver arriba"
+      "top": "Volver arriba",
+      "hero.hi": "Hola, soy Daniel Rivas",
+      "hero.title": "Automatizo el trabajo que le quita horas a tu equipo y construyo el software que lo sostiene.",
+      "proof.countries": "países con usuarios",
+      "about.off": "Fuera del código corro, voy al gym, viajo y no trabajo sin café ni música.",
+      "services.featured": "Servicio principal",
+      "services.cases": "Ejemplos de lo que hace en tu empresa",
+      "services.diag": "El diagnóstico de tu proceso va incluido en el piloto.",
+      "hero.areas": "Lo que hago",
+      "sol.kicker": "Soluciones destacadas",
+      "sol.title": "Dos flujos de agentes que uso en proyectos reales",
+      "sol.link": "Ver las soluciones destacadas",
+      "dev.kicker": "Solución destacada",
+      "dev.title": "dev-claude-pipeline",
+      "dev.sub": "Desarrollo con agentes de IA",
+      "dev.lead": "Un flujo de agentes sobre Claude Code que escribe el código y, al mismo tiempo, lo prueba, busca vulnerabilidades en ese mismo código y revisa la experiencia y el diseño. Nada se entrega sin que una persona lo apruebe.",
+      "dev.n1": "Requisito",
+      "dev.n2": "Código",
+      "dev.n3": "QA",
+      "dev.n4": "Pentesting",
+      "dev.n5": "UX/UI y diseño",
+      "dev.n6": "Revisión humana",
+      "dev.n7": "Entrega",
+      "dev.par": "En paralelo, sobre el mismo cambio",
+      "dev.b1": "El código se prueba y se ataca antes de llegar a ti, no después",
+      "dev.b2": "La interfaz se revisa contra buenas prácticas de UX/UI y accesibilidad",
+      "dev.b3": "Cada entrega sale con evidencia: pruebas, hallazgos y lo que se corrigió",
+      "dev.cta": "Quiero desarrollar así",
+      "diagram": "Diagrama del flujo"
     },
 
     en: {
-      "meta.title": "Daniel Rivas — AI automations, apps, and systems for your business",
+      "meta.title": "Daniel Rivas — AI automation, apps, and systems for companies",
       "meta.desc": "I automate your company's repetitive work with AI agents (Claude) and build custom apps, websites, and systems. Fixed price. Guatemala · Remote.",
       "nav.process": "Process",
       "nav.faq": "FAQ",
       "hero.role": "AI automations, apps, and systems for your business",
-      "services.lead": "Starting prices. After we talk I confirm a fixed price, with no surprise charges.",
+      "services.lead": "Starting prices. After we talk, I confirm a fixed price in writing.",
       "services.from": "From",
       "services.time": "Delivery",
       "services.month": "/ month",
       "services.monthly": "Monthly from",
       "services.pilot": "Pilot from",
-      "services.featured": "Most requested · AI for companies",
-      "services.cases": "What it can do in your company",
       "wa.pkg": "Hi Daniel, I saw your portfolio and I'm interested in: ",
       "wa.pkgEnd": ". Can you tell me more?",
       "projects.privateOwn": "Private code",
-      "process.kicker": "How we work",
-      "process.title": "From idea to launch in 4 steps",
+      "process.kicker": "Process",
+      "process.title": "How we work",
       "faq.kicker": "FAQ",
       "faq.title": "What people ask me most",
       "projects.active": "active people",
@@ -169,38 +181,26 @@ window.DR = {
       "nav.label": "Main navigation",
       "nav.about": "About",
       "nav.services": "Services",
-      "nav.projects": "Projects",
+      "nav.projects": "Work",
       "nav.experience": "Experience",
       "nav.contact": "Contact",
       "nav.menu": "Menu",
       "nav.lang": "Language",
       "cta.talk": "Let's talk",
 
-      "hero.loc": "Guatemala · Remote",
-      "hero.lead": "I put Claude-powered AI agents to work on the tasks that eat your team's hours, and I build the app, website, or system your business needs, end to end.",
-      "hero.sub": "Fixed price before we start, progress you can try every week, a person reviews what matters, and the code is yours.",
+      "hero.loc": "Software engineer · Guatemala",
+      "hero.lead": "I've spent 6+ years in healthcare, fintech, and banking. I work with Claude-based AI agents every day; now I put them to work at your company, along with whatever app, website, or system you need.",
+      "hero.sub": "Fixed price before we start · progress you can try every week · the code is yours.",
       "hero.cta1": "Get a quote on WhatsApp",
-      "hero.cta2": "See services and prices",
-      "hero.cv": "Download CV",
-      "hero.areas": "Core areas",
-      "area.sw": "Apps and websites",
-      "area.qa": "Business systems",
-      "area.ai": "AI agents and workflows",
-      "hero.hobbies": "Outside of code",
-      "hobby.create": "Building things",
-      "hobby.travel": "Traveling",
-      "hobby.run": "Running",
-      "hobby.gym": "Working out & gym",
-      "hobby.note": "I can't live without coffee and music.",
+      "hero.cta2": "See real work",
 
-      "proof.years": "years of experience in technology",
-      "proof.users": "active people on TatoCine",
-      "proof.pipeline": "agents in my QA pipeline",
-      "proof.paper": "fewer paper-based processes (Productos B&B)",
+      "proof.years": "years in healthcare, fintech, and banking",
+      "proof.users": "people use TatoCine",
+      "proof.pipeline": "QA agents I use every day",
 
       "about.kicker": "About",
-      "about.title": "I build, verify, and automate.",
-      "about.text": "Systems engineer with 6+ years in technology across Healthtech, Fintech, and banking. I use Claude every day at work: with it I built a team of 12 agents that tests software end to end. I bring that same approach to companies, along with complete apps, websites, and systems that I design, code, test, and launch, always with human review.",
+      "about.title": "I come from QA, and it shows in what I ship.",
+      "about.text": "I'm a systems engineer with 6+ years in tech, much of it testing other people's software in healthcare, fintech, and banking. So I ship with automated tests and evidence, not a \"should be done.\" I use Claude every day: with it I built a team of 12 agents that tests software end to end, and that same method is what I bring to your company.",
       "about.sectors": "Sectors",
       "about.sectorsVal": "Healthtech · Fintech · Banking · Industry",
       "about.langs": "Languages",
@@ -210,8 +210,8 @@ window.DR = {
 
 
 
-      "services.kicker": "Services and prices",
-      "services.title": "What I can do for your business",
+      "services.kicker": "Services and pricing",
+      "services.title": "What I can do for your company",
       "services.cta": "Get a quote",
 
       "pipe.kicker": "Featured solution",
@@ -229,7 +229,7 @@ window.DR = {
       "pipe.human": "Human decision",
 
       "projects.kicker": "Real work",
-      "projects.title": "Projects I've built",
+      "projects.title": "What I've built",
       "projects.case": "Success story",
       "projects.sold": "Sold to a client",
       "projects.private": "Client's private code",
@@ -255,8 +255,8 @@ window.DR = {
       "status.inprogress": "In progress",
 
       "contact.kicker": "Contact",
-      "contact.title": "Shall we start your project?",
-      "contact.lead": "Tell me what you need and I'll reply with next steps and a starting price.",
+      "contact.title": "Tell me what's eating your time",
+      "contact.lead": "Message me on WhatsApp or email. I reply myself, usually the same day, with next steps and a starting price.",
       "contact.wa": "Message on WhatsApp",
       "contact.mail": "Send an email",
       "contact.cv": "Download CV (Spanish)",
@@ -264,7 +264,35 @@ window.DR = {
       "wa.msg": "Hi Daniel, I saw your portfolio and I'd like to talk about",
       "wa.general": "a project.",
       "mail.subject": "Project from your portfolio",
-      "top": "Back to top"
+      "top": "Back to top",
+      "hero.hi": "Hi, I'm Daniel Rivas",
+      "hero.title": "I automate the work that eats your team's hours, and build the software that keeps it running.",
+      "proof.countries": "countries with users",
+      "about.off": "Outside of code I run, hit the gym, travel, and don't work without coffee and music.",
+      "services.featured": "Main service",
+      "services.cases": "Examples of what it does in your company",
+      "services.diag": "An assessment of your process is included in the pilot.",
+      "hero.areas": "What I do",
+      "sol.kicker": "Featured solutions",
+      "sol.title": "Two agent workflows I use on real projects",
+      "sol.link": "See the featured solutions",
+      "dev.kicker": "Featured solution",
+      "dev.title": "dev-claude-pipeline",
+      "dev.sub": "Development with AI agents",
+      "dev.lead": "An agent workflow on Claude Code that writes the code and, at the same time, tests it, looks for vulnerabilities in that same code, and reviews the experience and design. Nothing ships until a person approves it.",
+      "dev.n1": "Requirement",
+      "dev.n2": "Code",
+      "dev.n3": "QA",
+      "dev.n4": "Pentesting",
+      "dev.n5": "UX/UI and design",
+      "dev.n6": "Human review",
+      "dev.n7": "Delivery",
+      "dev.par": "In parallel, on the same change",
+      "dev.b1": "Code is tested and attacked before it reaches you, not after",
+      "dev.b2": "The interface is checked against UX/UI and accessibility best practices",
+      "dev.b3": "Every delivery comes with evidence: tests, findings, and what was fixed",
+      "dev.cta": "I want to build like this",
+      "diagram": "Workflow diagram"
     }
   },
 
@@ -289,12 +317,12 @@ window.DR = {
       id: "ai", icon: "nodes", price: "aiPilot", monthly: "aiMonthly", featured: true,
       title: { es: "Automatizaciones y agentes de IA para empresas", en: "AI automations and agents for companies" },
       desc: {
-        es: "Agentes con Claude, el modelo de IA de Anthropic, que hacen el trabajo repetitivo de tu equipo: responden, ordenan, resumen y avisan. Empezamos con un piloto sobre un proceso real y, si funciona, queda corriendo con mantenimiento mensual.",
-        en: "Agents built on Claude, Anthropic's AI model, that take over your team's repetitive work: they reply, sort, summarize, and alert. We start with a pilot on a real process and, if it works, it keeps running with monthly maintenance."
+        es: "Responder lo de siempre en WhatsApp, pasar datos de facturas a una hoja, armar el reporte del lunes: pongo agentes con Claude a hacer ese trabajo, con una persona de tu equipo aprobando lo importante. Empezamos con un piloto sobre un proceso real y, si te sirve, queda corriendo con una mensualidad.",
+        en: "Answering the same WhatsApp questions, copying invoice data into a sheet, putting together Monday's report: I set up Claude-based agents to do that work, with someone on your team approving what matters. We start with a pilot on a real process and, if it works for you, it keeps running for a monthly fee."
       },
       items: {
-        es: ["Atiende WhatsApp y correo: responde lo común y te pasa lo importante", "Lee facturas, contratos y formularios, los clasifica y saca los datos", "Reportes y resúmenes que llegan solos cada día o cada semana", "QA con agentes: el mismo método de mi pipeline de 12 agentes", "Se conecta con lo que ya usas: hojas, CRM, ERP, bases de datos o APIs", "Una persona aprueba lo que importa antes de que salga", "Tus datos no se usan para entrenar la IA y solo ve lo que necesita"],
-        en: ["Handles WhatsApp and email: answers the routine and hands you what matters", "Reads invoices, contracts, and forms, sorts them, and pulls out the data", "Reports and summaries delivered on their own every day or week", "QA with agents: the same method as my 12-agent pipeline", "Connects to what you already use: sheets, CRM, ERP, databases, or APIs", "A person approves what matters before it goes out", "Your data isn't used to train the AI and it only sees what it needs"]
+        es: ["Atiende WhatsApp y correo: responde lo común y te pasa lo importante", "Lee facturas, contratos y formularios, los clasifica y saca los datos", "Reportes y resúmenes que llegan solos cada día o cada semana", "QA con agentes, con el mismo método de mi pipeline de 12", "Se conecta con lo que ya usas: hojas, CRM, ERP, bases de datos o APIs", "Una persona aprueba lo que importa antes de que salga", "Cada agente ve solo los datos que necesita"],
+        en: ["Handles WhatsApp and email: answers the routine and hands you what matters", "Reads invoices, contracts, and forms, sorts them, and pulls out the data", "Reports and summaries delivered on their own every day or week", "QA with agents, using the same method as my 12-agent pipeline", "Connects to what you already use: sheets, CRM, ERP, databases, or APIs", "A person approves what matters before it goes out", "Each agent only sees the data it needs"]
       },
       time: { es: "Piloto de 2 a 3 semanas", en: "2 to 3 week pilot" }
     },
@@ -344,16 +372,16 @@ window.DR = {
 
   /* ---------- Cómo trabajamos ---------- */
   process: [
-    { title: { es: "Conversamos", en: "We talk" }, desc: { es: "Me cuentas qué necesitas por WhatsApp o en una llamada de 30 minutos. Sin costo.", en: "Tell me what you need on WhatsApp or in a 30-minute call. Free." } },
-    { title: { es: "Propuesta con precio cerrado", en: "Fixed-price proposal" }, desc: { es: "Te mando qué incluye, cuánto cuesta y cuándo está listo. Sin sorpresas.", en: "I send what's included, the price, and the delivery date. No surprises." } },
-    { title: { es: "Construcción con avances", en: "Build with weekly progress" }, desc: { es: "Cada semana ves y pruebas lo que va quedando.", en: "Every week you see and try what's ready." } },
-    { title: { es: "Entrega y soporte", en: "Delivery and support" }, desc: { es: "Lo publico, te explico cómo usarlo y queda soporte por 30 días.", en: "I publish it, show you how to use it, and you get 30 days of support." } }
+    { title: { es: "Conversamos", en: "We talk" }, desc: { es: "Me cuentas qué necesitas por WhatsApp o en una llamada de 30 minutos.", en: "Tell me what you need on WhatsApp or in a 30-minute call." }, out: { es: "Recibes: qué conviene hacer primero", en: "You get: what to do first" } },
+    { title: { es: "Propuesta con precio cerrado", en: "Fixed-price proposal" }, desc: { es: "Te mando qué incluye, cuánto cuesta y cuándo está listo.", en: "I send what's included, the price, and the delivery date." }, out: { es: "Recibes: propuesta escrita con fecha", en: "You get: a written proposal with a date" } },
+    { title: { es: "Construcción con avances", en: "Build with weekly progress" }, desc: { es: "Cada semana ves y pruebas lo que va quedando.", en: "Every week you see and try what's ready." }, out: { es: "Recibes: una demo cada semana", en: "You get: a demo every week" } },
+    { title: { es: "Entrega y soporte", en: "Delivery and support" }, desc: { es: "Lo publico, te explico cómo usarlo y queda soporte por 30 días.", en: "I publish it, show you how to use it, and you get 30 days of support." }, out: { es: "Recibes: código, accesos y 30 días de soporte", en: "You get: code, access, and 30 days of support" } }
   ],
 
   /* ---------- Preguntas frecuentes ---------- */
   faq: [
     { q: { es: "¿Qué es Claude y por qué lo uso?", en: "What is Claude and why do I use it?" }, a: { es: "Claude es el modelo de IA de la empresa Anthropic. Lo uso a diario en mi trabajo porque sigue instrucciones largas con precisión, escribe y revisa código, y lee documentos completos. Si tu empresa ya usa otro proveedor de IA, también me adapto.", en: "Claude is the AI model from Anthropic. I use it every day at work because it follows long instructions precisely, writes and reviews code, and reads full documents. If your company already uses another AI provider, I can work with that too." } },
-    { q: { es: "¿Mis datos quedan seguros si uso IA?", en: "Is my data safe if I use AI?" }, a: { es: "Uso la API comercial de Claude, que no entrena sus modelos con lo que le envías. Cada agente solo ve los datos que necesita, las claves quedan en tus cuentas y lo delicado lo aprueba una persona antes de salir.", en: "I use Claude's commercial API, which doesn't train its models on what you send. Each agent only sees the data it needs, keys stay in your accounts, and anything sensitive is approved by a person before it goes out." } },
+    { q: { es: "¿Mis datos quedan seguros si uso IA?", en: "Is my data safe if I use AI?" }, a: { es: "Uso la API comercial de Claude, que por defecto no usa lo que le envías para entrenar sus modelos. Cada agente solo ve los datos que necesita, las claves quedan en tus cuentas y lo delicado lo aprueba una persona antes de salir.", en: "I use Claude's commercial API, which by default doesn't use what you send to train its models. Each agent only sees the data it needs, keys stay in your accounts, and anything sensitive is approved by a person before it goes out." } },
     { q: { es: "¿Por qué un piloto y una mensualidad?", en: "Why a pilot and a monthly fee?" }, a: { es: "El piloto prueba la automatización sobre un proceso real tuyo en 2 a 3 semanas, con resultados medibles. Si te sirve, la mensualidad cubre el uso de la IA según tu volumen, ajustes, monitoreo y soporte. Si no te sirve, no sigues pagando.", en: "The pilot tests the automation on one of your real processes in 2 to 3 weeks, with measurable results. If it works for you, the monthly fee covers AI usage for your volume, tuning, monitoring, and support. If it doesn't, you stop paying." } },
     { q: { es: "¿Cómo se paga?", en: "How do payments work?" }, a: { es: "50 % para empezar y 50 % al entregar, por transferencia o depósito, en quetzales o dólares. En proyectos largos se paga por etapas.", en: "50% to start and 50% on delivery, by bank transfer, in quetzales or US dollars. Longer projects are paid in stages." } },
     { q: { es: "¿Cuánto tarda?", en: "How long does it take?" }, a: { es: "Cada paquete dice su tiempo. Al aceptar la propuesta te doy una fecha de entrega y avances cada semana.", en: "Each package lists its timeline. When you accept the proposal you get a delivery date and weekly updates." } },
@@ -428,7 +456,7 @@ window.DR = {
       },
       tagline: { es: "Tu dinero, claro y al día", en: "Your money, clear and up to date" },
       stack: ["React Native", "TypeScript", "Node.js", "PostgreSQL"],
-      icon: "chart", platforms: { es: "iPhone · Android · Web", en: "iPhone · Android · Web" }
+      img: { es: "assets/img/tutuqui-es", en: "assets/img/tutuqui-en" }
     },
     {
       id: "tinitravel",
@@ -445,7 +473,7 @@ window.DR = {
         en: ["Imports tickets and builds the itinerary", "Live flight tracking", "One-time purchase app"]
       },
       stack: ["JavaScript", "iOS", "Android", "PWA"],
-      icon: "globe", platforms: { es: "iPhone · Android · Web", en: "iPhone · Android · Web" }
+      img: { es: "assets/img/tinitravel-es", en: "assets/img/tinitravel-en" }
     },
     {
       id: "utzscan",
@@ -462,7 +490,7 @@ window.DR = {
         en: ["Camera scanner", "PDF signing and protection", "Everything stays on the device"]
       },
       stack: ["JavaScript", "pdf.js", "iOS", "Android"],
-      icon: "check", platforms: { es: "iPhone · Android · Mac", en: "iPhone · Android · Mac" }
+      img: { es: "assets/img/utzscan-es", en: "assets/img/utzscan-en" }
     },
     {
       id: "soundto", personal: true,
@@ -479,7 +507,7 @@ window.DR = {
       },
       tagline: { es: "Su propio servidor, dentro del teléfono", en: "Its own server, inside the phone" },
       stack: ["Python", "Flask", "Swift", "Kotlin", "JavaScript"],
-      icon: "server", platforms: { es: "iPhone · Android · Mac", en: "iPhone · Android · Mac" }
+      img: "assets/img/soundto"
     },
     {
       id: "tatotv",
@@ -508,7 +536,7 @@ window.DR = {
       img: "assets/img/tickets"
     },
     {
-      id: "restaurante",
+      id: "restaurante", minor: true,
       name: "Restaurante Catracho API",
       repo: "https://github.com/r1h1/restaurantecatrachoapi",
       kind: { es: "Backend · API REST", en: "Backend · REST API" },

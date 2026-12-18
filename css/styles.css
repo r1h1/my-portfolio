@@ -580,3 +580,65 @@ a.contact-chip:hover { border-color: var(--lime); background: var(--ink-2); }
 /* Rendimiento: el navegador omite pintar secciones fuera de pantalla hasta acercarse
    (Chrome/Edge/Opera/Brave 85+, Firefox 125+, Safari 18+; los demás lo ignoran). */
 .cv-auto { content-visibility: auto; contain-intrinsic-size: auto 1200px; }
+
+/* 18 dic 2026 — orden y textos nuevos, mismo diseño */
+.hero-hi { font-weight: 600; font-size: 1rem; color: #2B2E2B; }
+.hero-main h1 { font-size: 1.9rem; font-size: clamp(1.9rem, 4.6vw, 3rem); line-height: 1.08; letter-spacing: -0.03em; max-width: 24ch; }
+.pkg-diag { margin-top: 10px; font-size: .88rem; color: var(--muted-dark); }
+.step-out { margin-top: 10px; font-size: .86rem; font-weight: 600; color: var(--ink) !important; }
+.about-off { margin-top: 12px; color: var(--muted); }
+.minor-list { margin-top: 6px; }
+.minor-list li { margin-top: 4px; }
+.minor-list .link .ic { width: 14px; height: 14px; }
+.photo img { object-position: 50% 38%; }
+
+/* Soluciones destacadas: dev-claude-pipeline (diagrama SVG; compatible con Chromium 58+) */
+.pipe-h { margin: 0; font-size: inherit; }
+.pipe-dev { margin-top: var(--gap); }
+.devflow { margin: 26px 0 0; }
+.devflow-svg { display: none; width: 100%; height: auto; }
+.devflow-cap { display: none; margin-top: 10px; font-size: .86rem; color: var(--muted-dark); text-align: center; }
+.df-lines path { stroke: #4A4D4A; stroke-width: 2; }
+.df-node rect { fill: var(--ink-2); stroke: var(--line-dark); stroke-width: 1.5; }
+.df-par rect { stroke: #3F5A27; }
+.df-human rect { fill: var(--lime); stroke: var(--lime); }
+.df-node text { fill: #E4E6E4; font-family: var(--font); font-size: 17px; font-weight: 600; text-anchor: middle; }
+.df-human text { fill: var(--ink); }
+.devflow-list { counter-reset: df; }
+.devflow-list li {
+  counter-increment: df; position: relative; padding: 11px 12px 11px 48px; margin-top: 8px;
+  border: 1px solid var(--line-dark); border-radius: var(--r-md); background: var(--ink-2); font-weight: 600; font-size: .93rem; color: #E4E6E4;
+}
+.devflow-list li:first-child { margin-top: 0; }
+.devflow-list li::before {
+  content: counter(df); position: absolute; left: 12px; top: 10px; width: 26px; height: 26px; line-height: 26px; text-align: center;
+  border-radius: 8px; background: #262826; color: var(--lime); font-family: var(--mono); font-size: .76rem;
+}
+.devflow-list .df-human-li { background: var(--lime); border-color: var(--lime); color: var(--ink); }
+.devflow-list .df-human-li::before { background: rgba(17, 17, 17, .12); color: var(--ink); }
+.df-par-t { display: block; font-weight: 550; color: var(--muted-dark); font-size: .84rem; margin-bottom: 6px; }
+.df-chip { display: inline-block; margin: 0 6px 6px 0; padding: 4px 10px; border: 1px solid #3F5A27; border-radius: 999px; font-size: .84rem; color: var(--lime); }
+.dev-ticks { margin-top: 22px; }
+.pipe-dev .ticks li { color: #E4E6E4; }
+.pipe-dev .ticks li::before { border-color: var(--lime); }
+.pkg-sol { display: inline-flex; align-items: center; margin-top: 10px; font-size: .88rem; font-weight: 600; color: var(--lime); text-decoration: none; }
+.pkg-sol .ic { width: 16px; height: 16px; margin-right: 8px; }
+.pkg-sol span { border-bottom: 1px solid rgba(168, 230, 106, .4); }
+.pkg-sol:hover span { border-color: var(--lime); }
+
+/* Animación del flujo: solo cuando se ve y sin «reducir movimiento» */
+@keyframes df-dash { from { stroke-dashoffset: 28; } to { stroke-dashoffset: 0; } }
+@keyframes df-pulse { 0%, 100% { stroke: #3F5A27; } 40% { stroke: #A8E66A; } }
+.js .pipe-dev.is-in .df-lines path { stroke-dasharray: 6 8; -webkit-animation: df-dash 1.4s linear infinite; animation: df-dash 1.4s linear infinite; }
+.js .pipe-dev.is-in .df-par rect { -webkit-animation: df-pulse 3s ease-in-out infinite; animation: df-pulse 3s ease-in-out infinite; }
+.js .pipe-dev.is-in .df-par:nth-of-type(5) rect { -webkit-animation-delay: 1s; animation-delay: 1s; }
+.js .pipe-dev.is-in .df-par:nth-of-type(6) rect { -webkit-animation-delay: 2s; animation-delay: 2s; }
+.reduce-motion .pipe-dev .df-lines path, .reduce-motion .pipe-dev .df-par rect { -webkit-animation: none !important; animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .pipe-dev .df-lines path, .pipe-dev .df-par rect { -webkit-animation: none !important; animation: none !important; } }
+
+@media (min-width: 768px) {
+  .devflow-svg, .devflow-cap { display: block; }
+  .devflow-list { display: none; }
+  .dev-ticks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-gap: 18px; }
+  .dev-ticks li + li { margin-top: 0; }
+}

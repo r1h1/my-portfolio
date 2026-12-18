@@ -77,6 +77,7 @@
     $("#wa-main").href = safeUrl(waLink());
     $("#mail-main").href = safeUrl(mailLink());
     $("#pipe-cta").href = safeUrl(waLink("qa-claude-pipeline"));
+    var dc = $("#dev-cta"); if (dc) dc.href = safeUrl(waLink("dev-claude-pipeline"));
     var hw = $("#hero-wa"); if (hw) hw.href = safeUrl(waLink());
   }
 
@@ -126,6 +127,8 @@
               (mo ? '<p class="price price-mo"><span class="price-from">' + esc(t("services.monthly")) + '</span><strong>' + esc(mo.q) + '</strong><span class="price-usd">' + esc(mo.usd) + " " + esc(t("services.month")) + "</span></p>" : "") +
             "</div>" +
             (s.time ? '<p class="pkg-time">' + icon("clock") + "<span>" + esc(L(s.time)) + "</span></p>" : "") +
+            '<p class="pkg-diag">' + esc(t("services.diag")) + "</p>" +
+            '<a class="pkg-sol" href="#pipeline">' + icon("nodes") + "<span>" + esc(t("sol.link")) + ": qa-claude-pipeline · dev-claude-pipeline</span></a>" +
             ext(waPkg(title), icon("whatsapp") + "<span>" + esc(t("services.cta")) + "</span>", "btn btn-primary pkg-cta") +
           "</div>" +
           '<div class="pkg-feat-list"><h4 class="h-label">' + esc(t("services.cases")) + "</h4>" +
@@ -150,7 +153,8 @@
     var box = $("#process-list"); if (!box) return;
     box.innerHTML = D.process.map(function (p, i) {
       return '<li class="card step" data-reveal><span class="step-n">' + pad2(i + 1) + "</span>" +
-        "<h3>" + esc(L(p.title)) + "</h3><p>" + esc(L(p.desc)) + "</p></li>";
+        "<h3>" + esc(L(p.title)) + "</h3><p>" + esc(L(p.desc)) + "</p>" +
+        (p.out ? '<p class="step-out">' + esc(L(p.out)) + "</p>" : "") + "</li>";
     }).join("");
     stagger(box);
   }
@@ -229,7 +233,8 @@
 
   function renderProjects() {
     var feat = D.projects.filter(function (p) { return p.featured; })[0];
-    var rest = D.projects.filter(function (p) { return !p.featured; });
+    var rest = D.projects.filter(function (p) { return !p.featured && !p.minor; });
+    var minor = D.projects.filter(function (p) { return p.minor; });
 
     if (feat) {
       var name = L(feat.name);
@@ -259,7 +264,7 @@
     var grid = $("#projects-grid");
     grid.innerHTML = rest.map(function (p) {
       var name = L(p.name);
-      var visual = p.img ? shot(p.img, t("projects.shot") + " " + name, p.imgContain ? "shot-contain" : "")
+      var visual = p.img ? shot(L(p.img), t("projects.shot") + " " + name, p.imgContain ? "shot-contain" : "")
         : '<div class="project-ph" aria-hidden="true">' + icon(p.icon || "code") + '<span class="ph-name">' + esc(L(p.tagline) || name) + "</span>" +
           (p.platforms ? '<span class="ph-plat">' + esc(L(p.platforms)) + "</span>" : "") + "</div>";
       var foot = p.repo ? ext(p.repo, icon("github") + "<span>" + esc(t("projects.repo")) + "</span>", "btn btn-ghost btn-sm")
@@ -276,6 +281,10 @@
         "</div></article>";
     }).join("");
     stagger(grid, 90);
+    var mbox = $("#projects-minor");
+    if (mbox) mbox.innerHTML = minor.map(function (p) {
+      return "<li>" + ext(p.repo, "<span>" + esc(L(p.name)) + "</span>" + icon("external"), "link") + '<span class="muted small"> · ' + esc(L(p.kind)) + "</span></li>";
+    }).join("");
   }
 
   function renderExperience() {
