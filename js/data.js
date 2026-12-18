@@ -14,14 +14,19 @@ window.DR = {
   /* ---------- Textos fijos de la interfaz ---------- */
   i18n: {
     es: {
-      "meta.title": "Daniel Rivas — Apps, páginas web y automatizaciones para tu negocio",
-      "meta.desc": "Hago apps para iPhone y Android, páginas web, sistemas de inventario y ventas, y automatizaciones con WhatsApp e IA. Precio cerrado. Guatemala · Remoto.",
+      "meta.title": "Daniel Rivas — Automatizaciones con IA, apps y sistemas para tu negocio",
+      "meta.desc": "Automatizo el trabajo repetitivo de tu empresa con agentes de IA (Claude) y construyo apps, páginas web y sistemas a medida. Precio cerrado. Guatemala · Remoto.",
       "nav.process": "Proceso",
       "nav.faq": "Preguntas",
-      "hero.role": "Apps, páginas web, sistemas y automatizaciones para tu negocio",
+      "hero.role": "Automatizaciones con IA, apps y sistemas para tu negocio",
       "services.lead": "Precios de referencia. Después de conversar te confirmo un precio cerrado, sin cobros sorpresa.",
       "services.from": "Desde",
       "services.time": "Entrega",
+      "services.month": "/ mes",
+      "services.monthly": "Mensualidad desde",
+      "services.pilot": "Piloto desde",
+      "services.featured": "Lo más pedido · IA para empresas",
+      "services.cases": "Lo que puede hacer en tu empresa",
       "wa.pkg": "Hola Daniel, vi tu portafolio y me interesa: ",
       "wa.pkgEnd": ". ¿Me das más información?",
       "projects.privateOwn": "Código privado",
@@ -45,15 +50,15 @@ window.DR = {
       "cta.talk": "Hablemos",
 
       "hero.loc": "Guatemala · Remoto",
-      "hero.lead": "Construyo la app, la página o el sistema que tu negocio necesita, de principio a fin: diseño, programación, pruebas y publicación.",
-      "hero.sub": "Precio cerrado antes de empezar, avances que puedes probar cada semana y el código queda a tu nombre.",
+      "hero.lead": "Pongo a trabajar agentes de IA con Claude en las tareas que hoy le quitan horas a tu equipo, y construyo la app, la página o el sistema que tu negocio necesita, de principio a fin.",
+      "hero.sub": "Precio cerrado antes de empezar, avances que puedes probar cada semana, una persona revisa lo importante y el código queda a tu nombre.",
       "hero.cta1": "Cotizar por WhatsApp",
       "hero.cta2": "Ver servicios y precios",
       "hero.cv": "Descargar CV",
       "hero.areas": "Áreas principales",
       "area.sw": "Apps y páginas web",
-      "area.qa": "Automatizaciones",
-      "area.ai": "Sistemas e IA",
+      "area.qa": "Sistemas para negocios",
+      "area.ai": "Agentes y flujos con IA",
       "hero.hobbies": "Fuera del código",
       "hobby.create": "Crear cosas",
       "hobby.travel": "Viajar",
@@ -68,7 +73,7 @@ window.DR = {
 
       "about.kicker": "Sobre mí",
       "about.title": "Construyo, verifico y automatizo.",
-      "about.text": "Ingeniero en sistemas con más de 6 años en tecnología, en Healthtech, Fintech y banca. Hoy construyo apps, páginas y sistemas completos para negocios: los diseño, los programo, los pruebo y los publico, y automatizo con IA lo que se repite, siempre con revisión humana.",
+      "about.text": "Ingeniero en sistemas con más de 6 años en tecnología, en Healthtech, Fintech y banca. Uso Claude todos los días en mi trabajo: con él armé un equipo de 12 agentes que prueba software de punta a punta. Eso mismo lo llevo a empresas, junto con apps, páginas y sistemas completos que diseño, programo, pruebo y publico, siempre con revisión humana.",
       "about.sectors": "Sectores",
       "about.sectorsVal": "Healthtech · Fintech · Banca · Industria",
       "about.langs": "Idiomas",
@@ -93,7 +98,7 @@ window.DR = {
       "pipe.for": "Para quién",
       "pipe.how": "Cómo lo implemento",
       "pipe.note": "Diseño propio, adaptado a tu proceso. No publico su código ni sus prompts.",
-      "pipe.cta": "Quiero automatizar mi QA",
+      "pipe.cta": "Quiero agentes así en mi empresa",
       "pipe.human": "Decisión humana",
 
       "projects.kicker": "Casos reales",
@@ -136,14 +141,19 @@ window.DR = {
     },
 
     en: {
-      "meta.title": "Daniel Rivas — Apps, websites, and automations for your business",
-      "meta.desc": "I build iPhone and Android apps, websites, inventory and sales systems, and WhatsApp and AI automations. Fixed price. Guatemala · Remote.",
+      "meta.title": "Daniel Rivas — AI automations, apps, and systems for your business",
+      "meta.desc": "I automate your company's repetitive work with AI agents (Claude) and build custom apps, websites, and systems. Fixed price. Guatemala · Remote.",
       "nav.process": "Process",
       "nav.faq": "FAQ",
-      "hero.role": "Apps, websites, systems, and automations for your business",
+      "hero.role": "AI automations, apps, and systems for your business",
       "services.lead": "Starting prices. After we talk I confirm a fixed price, with no surprise charges.",
       "services.from": "From",
       "services.time": "Delivery",
+      "services.month": "/ month",
+      "services.monthly": "Monthly from",
+      "services.pilot": "Pilot from",
+      "services.featured": "Most requested · AI for companies",
+      "services.cases": "What it can do in your company",
       "wa.pkg": "Hi Daniel, I saw your portfolio and I'm interested in: ",
       "wa.pkgEnd": ". Can you tell me more?",
       "projects.privateOwn": "Private code",
@@ -167,15 +177,15 @@ window.DR = {
       "cta.talk": "Let's talk",
 
       "hero.loc": "Guatemala · Remote",
-      "hero.lead": "I build the app, website, or system your business needs, end to end: design, code, testing, and launch.",
-      "hero.sub": "Fixed price before we start, progress you can try every week, and the code is yours.",
+      "hero.lead": "I put Claude-powered AI agents to work on the tasks that eat your team's hours, and I build the app, website, or system your business needs, end to end.",
+      "hero.sub": "Fixed price before we start, progress you can try every week, a person reviews what matters, and the code is yours.",
       "hero.cta1": "Get a quote on WhatsApp",
       "hero.cta2": "See services and prices",
       "hero.cv": "Download CV",
       "hero.areas": "Core areas",
       "area.sw": "Apps and websites",
-      "area.qa": "Automations",
-      "area.ai": "Systems and AI",
+      "area.qa": "Business systems",
+      "area.ai": "AI agents and workflows",
       "hero.hobbies": "Outside of code",
       "hobby.create": "Building things",
       "hobby.travel": "Traveling",
@@ -190,7 +200,7 @@ window.DR = {
 
       "about.kicker": "About",
       "about.title": "I build, verify, and automate.",
-      "about.text": "Systems engineer with 6+ years in technology across Healthtech, Fintech, and banking. Today I build complete apps, websites, and systems for businesses: I design, code, test, and launch them, and I automate repetitive work with AI, always with human review.",
+      "about.text": "Systems engineer with 6+ years in technology across Healthtech, Fintech, and banking. I use Claude every day at work: with it I built a team of 12 agents that tests software end to end. I bring that same approach to companies, along with complete apps, websites, and systems that I design, code, test, and launch, always with human review.",
       "about.sectors": "Sectors",
       "about.sectorsVal": "Healthtech · Fintech · Banking · Industry",
       "about.langs": "Languages",
@@ -215,7 +225,7 @@ window.DR = {
       "pipe.for": "Who it's for",
       "pipe.how": "How I implement it",
       "pipe.note": "My own design, adapted to your process. I don't publish its code or prompts.",
-      "pipe.cta": "Automate my QA",
+      "pipe.cta": "I want agents like this",
       "pipe.human": "Human decision",
 
       "projects.kicker": "Real work",
@@ -263,16 +273,31 @@ window.DR = {
    * Para cambiar un precio, cambia solo el número.  */
   pricing: {
     usdRate: 7.7,
-    web: 2500,
-    automation: 1500,
-    system: 6000,
-    app: 12000,
-    business: 800,
-    qa: 4000
+    aiPilot: 7500,
+    aiMonthly: 1500,
+    web: 3000,
+    automation: 2000,
+    system: 7500,
+    app: 15000,
+    business: 1000,
+    qa: 5000
   },
 
   /* ---------- Paquetes de servicios ---------- */
   services: [
+    {
+      id: "ai", icon: "nodes", price: "aiPilot", monthly: "aiMonthly", featured: true,
+      title: { es: "Automatizaciones y agentes de IA para empresas", en: "AI automations and agents for companies" },
+      desc: {
+        es: "Agentes con Claude, el modelo de IA de Anthropic, que hacen el trabajo repetitivo de tu equipo: responden, ordenan, resumen y avisan. Empezamos con un piloto sobre un proceso real y, si funciona, queda corriendo con mantenimiento mensual.",
+        en: "Agents built on Claude, Anthropic's AI model, that take over your team's repetitive work: they reply, sort, summarize, and alert. We start with a pilot on a real process and, if it works, it keeps running with monthly maintenance."
+      },
+      items: {
+        es: ["Atiende WhatsApp y correo: responde lo común y te pasa lo importante", "Lee facturas, contratos y formularios, los clasifica y saca los datos", "Reportes y resúmenes que llegan solos cada día o cada semana", "QA con agentes: el mismo método de mi pipeline de 12 agentes", "Se conecta con lo que ya usas: hojas, CRM, ERP, bases de datos o APIs", "Una persona aprueba lo que importa antes de que salga", "Tus datos no se usan para entrenar la IA y solo ve lo que necesita"],
+        en: ["Handles WhatsApp and email: answers the routine and hands you what matters", "Reads invoices, contracts, and forms, sorts them, and pulls out the data", "Reports and summaries delivered on their own every day or week", "QA with agents: the same method as my 12-agent pipeline", "Connects to what you already use: sheets, CRM, ERP, databases, or APIs", "A person approves what matters before it goes out", "Your data isn't used to train the AI and it only sees what it needs"]
+      },
+      time: { es: "Piloto de 2 a 3 semanas", en: "2 to 3 week pilot" }
+    },
     {
       id: "web", icon: "globe", price: "web",
       title: { es: "Página web o tienda en línea", en: "Website or online store" },
@@ -282,8 +307,8 @@ window.DR = {
     },
     {
       id: "automation", icon: "bolt", price: "automation",
-      title: { es: "Automatizaciones", en: "Automations" },
-      desc: { es: "Lo que hoy haces a mano cada día, hecho solo.", en: "The things you do by hand every day, done for you." },
+      title: { es: "Automatización rápida", en: "Quick automation" },
+      desc: { es: "Una tarea que hoy haces a mano cada día, hecha sola. Ideal para negocios pequeños.", en: "One task you do by hand every day, done for you. Great for small businesses." },
       items: { es: ["Mensajes y recordatorios por WhatsApp", "Reportes que llegan solos a tu correo", "Conectar tus sistemas, hojas y formularios", "IA que clasifica, resume o responde"], en: ["WhatsApp messages and reminders", "Reports delivered to your inbox", "Connecting your systems, sheets, and forms", "AI that sorts, summarizes, or replies"] },
       time: { es: "1 a 2 semanas", en: "1 to 2 weeks" }
     },
@@ -327,6 +352,9 @@ window.DR = {
 
   /* ---------- Preguntas frecuentes ---------- */
   faq: [
+    { q: { es: "¿Qué es Claude y por qué lo uso?", en: "What is Claude and why do I use it?" }, a: { es: "Claude es el modelo de IA de la empresa Anthropic. Lo uso a diario en mi trabajo porque sigue instrucciones largas con precisión, escribe y revisa código, y lee documentos completos. Si tu empresa ya usa otro proveedor de IA, también me adapto.", en: "Claude is the AI model from Anthropic. I use it every day at work because it follows long instructions precisely, writes and reviews code, and reads full documents. If your company already uses another AI provider, I can work with that too." } },
+    { q: { es: "¿Mis datos quedan seguros si uso IA?", en: "Is my data safe if I use AI?" }, a: { es: "Uso la API comercial de Claude, que no entrena sus modelos con lo que le envías. Cada agente solo ve los datos que necesita, las claves quedan en tus cuentas y lo delicado lo aprueba una persona antes de salir.", en: "I use Claude's commercial API, which doesn't train its models on what you send. Each agent only sees the data it needs, keys stay in your accounts, and anything sensitive is approved by a person before it goes out." } },
+    { q: { es: "¿Por qué un piloto y una mensualidad?", en: "Why a pilot and a monthly fee?" }, a: { es: "El piloto prueba la automatización sobre un proceso real tuyo en 2 a 3 semanas, con resultados medibles. Si te sirve, la mensualidad cubre el uso de la IA según tu volumen, ajustes, monitoreo y soporte. Si no te sirve, no sigues pagando.", en: "The pilot tests the automation on one of your real processes in 2 to 3 weeks, with measurable results. If it works for you, the monthly fee covers AI usage for your volume, tuning, monitoring, and support. If it doesn't, you stop paying." } },
     { q: { es: "¿Cómo se paga?", en: "How do payments work?" }, a: { es: "50 % para empezar y 50 % al entregar, por transferencia o depósito, en quetzales o dólares. En proyectos largos se paga por etapas.", en: "50% to start and 50% on delivery, by bank transfer, in quetzales or US dollars. Longer projects are paid in stages." } },
     { q: { es: "¿Cuánto tarda?", en: "How long does it take?" }, a: { es: "Cada paquete dice su tiempo. Al aceptar la propuesta te doy una fecha de entrega y avances cada semana.", en: "Each package lists its timeline. When you accept the proposal you get a delivery date and weekly updates." } },
     { q: { es: "¿Qué pasa después de la entrega?", en: "What happens after delivery?" }, a: { es: "Tienes 30 días de soporte para arreglos. Después puedes contratar mantenimiento mensual para cambios, copias de seguridad y actualizaciones.", en: "You get 30 days of support for fixes. After that you can hire monthly maintenance for changes, backups, and updates." } },

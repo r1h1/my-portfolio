@@ -114,6 +114,25 @@
     var box = $("#services-grid");
     box.innerHTML = D.services.map(function (s) {
       var pr = priceOf(s.price), title = L(s.title);
+      if (s.featured) {
+        var mo = priceOf(s.monthly);
+        return '<article class="card service pkg pkg-featured" id="pkg-' + esc(s.id) + '" data-reveal>' +
+          '<div class="pkg-feat-main">' +
+            '<p class="kicker kicker-accent">' + esc(t("services.featured")) + "</p>" +
+            "<h3>" + esc(title) + "</h3>" +
+            '<p class="service-desc">' + esc(L(s.desc)) + "</p>" +
+            '<div class="feat-prices">' +
+              (pr ? '<p class="price"><span class="price-from">' + esc(t("services.pilot")) + '</span><strong>' + esc(pr.q) + '</strong><span class="price-usd">' + esc(pr.usd) + "</span></p>" : "") +
+              (mo ? '<p class="price price-mo"><span class="price-from">' + esc(t("services.monthly")) + '</span><strong>' + esc(mo.q) + '</strong><span class="price-usd">' + esc(mo.usd) + " " + esc(t("services.month")) + "</span></p>" : "") +
+            "</div>" +
+            (s.time ? '<p class="pkg-time">' + icon("clock") + "<span>" + esc(L(s.time)) + "</span></p>" : "") +
+            ext(waPkg(title), icon("whatsapp") + "<span>" + esc(t("services.cta")) + "</span>", "btn btn-primary pkg-cta") +
+          "</div>" +
+          '<div class="pkg-feat-list"><h4 class="h-label">' + esc(t("services.cases")) + "</h4>" +
+            '<ul class="ticks">' + L(s.items).map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>" +
+          "</div>" +
+          "</article>";
+      }
       return '<article class="card service pkg" id="pkg-' + esc(s.id) + '" data-reveal>' +
         '<span class="service-ic">' + icon(s.icon) + "</span>" +
         "<h3>" + esc(title) + "</h3>" +
