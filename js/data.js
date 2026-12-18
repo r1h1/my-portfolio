@@ -14,8 +14,25 @@ window.DR = {
   /* ---------- Textos fijos de la interfaz ---------- */
   i18n: {
     es: {
-      "meta.title": "Daniel Rivas — QA Engineer / SDET · Software Engineering · AI Engineering",
-      "meta.desc": "Desarrollo software a medida, automatizo la calidad de productos digitales e implemento workflows con IA y agentes LLM. Guatemala · Remoto.",
+      "meta.title": "Daniel Rivas — Apps, páginas web y automatizaciones para tu negocio",
+      "meta.desc": "Hago apps para iPhone y Android, páginas web, sistemas de inventario y ventas, y automatizaciones con WhatsApp e IA. Precio cerrado. Guatemala · Remoto.",
+      "nav.process": "Proceso",
+      "nav.faq": "Preguntas",
+      "hero.role": "Apps, páginas web, sistemas y automatizaciones para tu negocio",
+      "services.lead": "Precios de referencia. Después de conversar te confirmo un precio cerrado, sin cobros sorpresa.",
+      "services.from": "Desde",
+      "services.time": "Entrega",
+      "wa.pkg": "Hola Daniel, vi tu portafolio y me interesa: ",
+      "wa.pkgEnd": ". ¿Me das más información?",
+      "projects.privateOwn": "Código privado",
+      "process.kicker": "Cómo trabajamos",
+      "process.title": "De la idea a la entrega en 4 pasos",
+      "faq.kicker": "Preguntas frecuentes",
+      "faq.title": "Lo que más me preguntan",
+      "projects.active": "personas activas",
+      "projects.dailyBack": "vuelven cada día",
+      "projects.personal": "Proyecto personal",
+      "projects.live": "Ver TatoCine",
       "skip": "Saltar al contenido",
       "nav.label": "Navegación principal",
       "nav.about": "Sobre mí",
@@ -28,15 +45,15 @@ window.DR = {
       "cta.talk": "Hablemos",
 
       "hero.loc": "Guatemala · Remoto",
-      "hero.lead": "Desarrollo software a medida, automatizo su calidad de software y creo flujos con IA para que tu equipo entregue con más control y confianza a tus clientes.",
-      "hero.sub": "Respaldo cada entrega con criterio y experiencia humana, flujos ágiles de trabajo, tiempos de entrega claros y respuestas cortas y eficientes.",
-      "hero.cta1": "Hablemos de tu proyecto",
-      "hero.cta2": "Ver proyectos",
+      "hero.lead": "Construyo la app, la página o el sistema que tu negocio necesita, de principio a fin: diseño, programación, pruebas y publicación.",
+      "hero.sub": "Precio cerrado antes de empezar, avances que puedes probar cada semana y el código queda a tu nombre.",
+      "hero.cta1": "Cotizar por WhatsApp",
+      "hero.cta2": "Ver servicios y precios",
       "hero.cv": "Descargar CV",
       "hero.areas": "Áreas principales",
-      "area.sw": "Software a medida",
-      "area.qa": "QA Automation",
-      "area.ai": "AI Engineering",
+      "area.sw": "Apps y páginas web",
+      "area.qa": "Automatizaciones",
+      "area.ai": "Sistemas e IA",
       "hero.hobbies": "Fuera del código",
       "hobby.create": "Crear cosas",
       "hobby.travel": "Viajar",
@@ -45,13 +62,13 @@ window.DR = {
       "hobby.note": "No puedo vivir sin café ni música.",
 
       "proof.years": "años de experiencia en tecnología",
-      "proof.users": "usuarios diarios en TatoCine",
+      "proof.users": "personas activas en TatoCine",
       "proof.pipeline": "agentes en mi pipeline de QA",
       "proof.paper": "menos procesos en papel (Productos B&B)",
 
       "about.kicker": "Sobre mí",
       "about.title": "Construyo, verifico y automatizo.",
-      "about.text": "Ingeniero en sistemas con más de 6 años en tecnología, en Healthtech, Fintech y banca. Desarrollo software, defino cómo comprobar su calidad y automatizo partes del proceso con IA, siempre con evidencia y revisión humana.",
+      "about.text": "Ingeniero en sistemas con más de 6 años en tecnología, en Healthtech, Fintech y banca. Hoy construyo apps, páginas y sistemas completos para negocios: los diseño, los programo, los pruebo y los publico, y automatizo con IA lo que se repite, siempre con revisión humana.",
       "about.sectors": "Sectores",
       "about.sectorsVal": "Healthtech · Fintech · Banca · Industria",
       "about.langs": "Idiomas",
@@ -61,9 +78,9 @@ window.DR = {
 
 
 
-      "services.kicker": "Servicios",
-      "services.title": "Cómo puedo ayudarte",
-      "services.cta": "Consultar por WhatsApp",
+      "services.kicker": "Servicios y precios",
+      "services.title": "Qué puedo hacer por tu negocio",
+      "services.cta": "Cotizar este servicio",
 
       "pipe.kicker": "Solución destacada",
       "pipe.title": "qa-claude-pipeline",
@@ -79,8 +96,8 @@ window.DR = {
       "pipe.cta": "Quiero automatizar mi QA",
       "pipe.human": "Decisión humana",
 
-      "projects.kicker": "Proyectos",
-      "projects.title": "Proyectos seleccionados",
+      "projects.kicker": "Casos reales",
+      "projects.title": "Proyectos que he construido",
       "projects.case": "Caso de éxito",
       "projects.sold": "Vendido a cliente",
       "projects.private": "Código privado del cliente",
@@ -89,7 +106,7 @@ window.DR = {
       "projects.all": "Ver todos en GitHub",
       "projects.users": "usuarios diarios",
       "projects.countries": "países",
-      "projects.statsNote": "Dato a noviembre de 2026.",
+      "projects.statsNote": "Datos a diciembre de 2026.",
       "projects.shot": "Captura de pantalla de",
 
       "exp.kicker": "Trayectoria",
@@ -106,8 +123,8 @@ window.DR = {
       "status.inprogress": "En curso",
 
       "contact.kicker": "Contacto",
-      "contact.title": "Hablemos de tu proyecto",
-      "contact.lead": "Cuéntame qué necesitas por WhatsApp o correo y te respondo con los siguientes pasos.",
+      "contact.title": "¿Empezamos tu proyecto?",
+      "contact.lead": "Cuéntame qué necesitas y te respondo con los siguientes pasos y un precio de referencia.",
       "contact.wa": "Escribir por WhatsApp",
       "contact.mail": "Enviar correo",
       "contact.cv": "Descargar CV",
@@ -119,8 +136,25 @@ window.DR = {
     },
 
     en: {
-      "meta.title": "Daniel Rivas — QA Engineer / SDET · Software Engineering · AI Engineering",
-      "meta.desc": "I build custom software, automate quality for digital products, and implement AI and LLM-agent workflows. Guatemala · Remote.",
+      "meta.title": "Daniel Rivas — Apps, websites, and automations for your business",
+      "meta.desc": "I build iPhone and Android apps, websites, inventory and sales systems, and WhatsApp and AI automations. Fixed price. Guatemala · Remote.",
+      "nav.process": "Process",
+      "nav.faq": "FAQ",
+      "hero.role": "Apps, websites, systems, and automations for your business",
+      "services.lead": "Starting prices. After we talk I confirm a fixed price, with no surprise charges.",
+      "services.from": "From",
+      "services.time": "Delivery",
+      "wa.pkg": "Hi Daniel, I saw your portfolio and I'm interested in: ",
+      "wa.pkgEnd": ". Can you tell me more?",
+      "projects.privateOwn": "Private code",
+      "process.kicker": "How we work",
+      "process.title": "From idea to launch in 4 steps",
+      "faq.kicker": "FAQ",
+      "faq.title": "What people ask me most",
+      "projects.active": "active people",
+      "projects.dailyBack": "come back daily",
+      "projects.personal": "Personal project",
+      "projects.live": "Visit TatoCine",
       "skip": "Skip to content",
       "nav.label": "Main navigation",
       "nav.about": "About",
@@ -133,15 +167,15 @@ window.DR = {
       "cta.talk": "Let's talk",
 
       "hero.loc": "Guatemala · Remote",
-      "hero.lead": "I build custom software, automate its software quality, and create AI workflows so your team delivers to your clients with more control and confidence.",
-      "hero.sub": "Every delivery is backed by human judgment and experience, agile workflows, clear delivery times, and short, efficient responses.",
-      "hero.cta1": "Discuss your project",
-      "hero.cta2": "View projects",
+      "hero.lead": "I build the app, website, or system your business needs, end to end: design, code, testing, and launch.",
+      "hero.sub": "Fixed price before we start, progress you can try every week, and the code is yours.",
+      "hero.cta1": "Get a quote on WhatsApp",
+      "hero.cta2": "See services and prices",
       "hero.cv": "Download CV",
       "hero.areas": "Core areas",
-      "area.sw": "Custom software",
-      "area.qa": "QA Automation",
-      "area.ai": "AI Engineering",
+      "area.sw": "Apps and websites",
+      "area.qa": "Automations",
+      "area.ai": "Systems and AI",
       "hero.hobbies": "Outside of code",
       "hobby.create": "Building things",
       "hobby.travel": "Traveling",
@@ -150,13 +184,13 @@ window.DR = {
       "hobby.note": "I can't live without coffee and music.",
 
       "proof.years": "years of experience in technology",
-      "proof.users": "daily users on TatoCine",
+      "proof.users": "active people on TatoCine",
       "proof.pipeline": "agents in my QA pipeline",
       "proof.paper": "fewer paper-based processes (Productos B&B)",
 
       "about.kicker": "About",
       "about.title": "I build, verify, and automate.",
-      "about.text": "Systems engineer with 6+ years in technology across Healthtech, Fintech, and banking. I build software, define how to verify its quality, and automate parts of the process with AI, always with evidence and human review.",
+      "about.text": "Systems engineer with 6+ years in technology across Healthtech, Fintech, and banking. Today I build complete apps, websites, and systems for businesses: I design, code, test, and launch them, and I automate repetitive work with AI, always with human review.",
       "about.sectors": "Sectors",
       "about.sectorsVal": "Healthtech · Fintech · Banking · Industry",
       "about.langs": "Languages",
@@ -166,9 +200,9 @@ window.DR = {
 
 
 
-      "services.kicker": "Services",
-      "services.title": "How I can help",
-      "services.cta": "Ask on WhatsApp",
+      "services.kicker": "Services and prices",
+      "services.title": "What I can do for your business",
+      "services.cta": "Get a quote",
 
       "pipe.kicker": "Featured solution",
       "pipe.title": "qa-claude-pipeline",
@@ -184,8 +218,8 @@ window.DR = {
       "pipe.cta": "Automate my QA",
       "pipe.human": "Human decision",
 
-      "projects.kicker": "Projects",
-      "projects.title": "Selected projects",
+      "projects.kicker": "Real work",
+      "projects.title": "Projects I've built",
       "projects.case": "Success story",
       "projects.sold": "Sold to a client",
       "projects.private": "Client's private code",
@@ -194,7 +228,7 @@ window.DR = {
       "projects.all": "View all on GitHub",
       "projects.users": "daily users",
       "projects.countries": "countries",
-      "projects.statsNote": "As of November 2026.",
+      "projects.statsNote": "As of December 2026.",
       "projects.shot": "Screenshot of",
 
       "exp.kicker": "Career",
@@ -211,8 +245,8 @@ window.DR = {
       "status.inprogress": "In progress",
 
       "contact.kicker": "Contact",
-      "contact.title": "Let's talk about your project",
-      "contact.lead": "Message me on WhatsApp or email and I'll reply with next steps.",
+      "contact.title": "Shall we start your project?",
+      "contact.lead": "Tell me what you need and I'll reply with next steps and a starting price.",
       "contact.wa": "Message on WhatsApp",
       "contact.mail": "Send an email",
       "contact.cv": "Download CV (Spanish)",
@@ -224,32 +258,80 @@ window.DR = {
     }
   },
 
-  /* ---------- Servicios ---------- */
+  /* ---------- Precios (EDITA AQUÍ) ----------
+   * Un solo lugar para todos los precios. «q» = quetzales; los dólares se calculan con usdRate y se redondean a 5.
+   * Para cambiar un precio, cambia solo el número.  */
+  pricing: {
+    usdRate: 7.7,
+    web: 2500,
+    automation: 1500,
+    system: 6000,
+    app: 12000,
+    business: 800,
+    qa: 4000
+  },
+
+  /* ---------- Paquetes de servicios ---------- */
   services: [
     {
-      id: "software", icon: "code",
-      title: { es: "Software a medida", en: "Custom software" },
-      desc: { es: "Convierto procesos manuales en aplicaciones web mantenibles.", en: "I turn manual processes into maintainable web apps." },
-      items: { es: ["Apps web y herramientas internas", "APIs REST e integraciones REST/SOAP", "MVPs y mejora de sistemas existentes"], en: ["Web apps and internal tools", "REST APIs and REST/SOAP integrations", "MVPs and improving existing systems"] }
+      id: "web", icon: "globe", price: "web",
+      title: { es: "Página web o tienda en línea", en: "Website or online store" },
+      desc: { es: "Para que te encuentren en Google y te escriban por WhatsApp.", en: "So people find you on Google and message you on WhatsApp." },
+      items: { es: ["Diseño a la medida, rápido en celular", "Botón de WhatsApp, mapa y redes", "Catálogo o tienda con pagos si lo necesitas", "Publicada con tu dominio"], en: ["Custom design, fast on phones", "WhatsApp button, map, and socials", "Catalog or store with payments if you need it", "Published on your domain"] },
+      time: { es: "1 a 3 semanas", en: "1 to 3 weeks" }
     },
     {
-      id: "qa", icon: "check",
-      title: { es: "QA Automation", en: "QA Automation" },
-      desc: { es: "Menos errores en producción, con pruebas que se mantienen.", en: "Fewer production bugs, with tests that stay maintainable." },
-      items: { es: ["Estrategia de QA basada en riesgo", "E2E y API con Playwright y Cypress", "Trazabilidad y evidencia revisable"], en: ["Risk-based QA strategy", "E2E and API with Playwright and Cypress", "Traceability and reviewable evidence"] }
+      id: "automation", icon: "bolt", price: "automation",
+      title: { es: "Automatizaciones", en: "Automations" },
+      desc: { es: "Lo que hoy haces a mano cada día, hecho solo.", en: "The things you do by hand every day, done for you." },
+      items: { es: ["Mensajes y recordatorios por WhatsApp", "Reportes que llegan solos a tu correo", "Conectar tus sistemas, hojas y formularios", "IA que clasifica, resume o responde"], en: ["WhatsApp messages and reminders", "Reports delivered to your inbox", "Connecting your systems, sheets, and forms", "AI that sorts, summarizes, or replies"] },
+      time: { es: "1 a 2 semanas", en: "1 to 2 weeks" }
     },
     {
-      id: "ai", icon: "nodes",
-      title: { es: "AI Engineering", en: "AI Engineering" },
-      desc: { es: "Automatización con LLMs, con límites y validación.", en: "LLM automation with guardrails and validation." },
-      items: { es: ["Agentes y pipelines multiagente", "Claude Code, Skills, hooks y MCPs", "Evals y control de alucinaciones"], en: ["Agents and multi-agent pipelines", "Claude Code, Skills, hooks, and MCPs", "Evals and hallucination control"] }
+      id: "system", icon: "chart", price: "system",
+      title: { es: "Sistema para tu negocio", en: "Business system" },
+      desc: { es: "Inventario, ventas y finanzas en un solo lugar, sin hojas sueltas.", en: "Inventory, sales, and finances in one place, no loose spreadsheets." },
+      items: { es: ["Inventario, ventas y caja", "Usuarios con permisos para tu equipo", "Reportes del mes en un toque", "Funciona en celular, tablet y compu"], en: ["Inventory, sales, and cash", "User roles for your team", "Monthly reports in one tap", "Works on phone, tablet, and computer"] },
+      time: { es: "3 a 6 semanas", en: "3 to 6 weeks" }
     },
     {
-      id: "mentor", icon: "chat",
-      title: { es: "Consultoría y mentoría", en: "Consulting & mentorship" },
-      desc: { es: "Para equipos que quieren usar IA con criterio de ingeniería.", en: "For teams that want to use AI with engineering judgment." },
-      items: { es: ["Claude Code para desarrollo y QA", "Diseño de agentes y workflows", "Sesiones 1:1 o para equipos"], en: ["Claude Code for development and QA", "Agent and workflow design", "1:1 or team sessions"] }
+      id: "app", icon: "phone", price: "app",
+      title: { es: "App completa", en: "Full app" },
+      desc: { es: "Tu idea convertida en app, de la pantalla al servidor.", en: "Your idea turned into an app, from screen to server." },
+      items: { es: ["iPhone, Android y web; Mac, tablet o TV si lo necesitas", "Diseño, servidor y base de datos", "Pruebas automáticas antes de cada entrega", "Publicación en App Store y Google Play"], en: ["iPhone, Android, and web; Mac, tablet, or TV if you need it", "Design, server, and database", "Automated tests before every delivery", "Publishing on the App Store and Google Play"] },
+      time: { es: "6 a 12 semanas", en: "6 to 12 weeks" }
+    },
+    {
+      id: "business", icon: "bulb", price: "business",
+      title: { es: "Modelo de negocio y precios", en: "Business model and pricing" },
+      desc: { es: "Cómo cobrar por tu app o servicio antes de construirlo.", en: "How to charge for your app or service before you build it." },
+      items: { es: ["Pago único, suscripción o anuncios: qué conviene", "Planes y precios con números reales", "Qué construir primero y qué después", "Sesión de 1 hora y documento con el plan"], en: ["One-time, subscription, or ads: what fits", "Plans and prices with real numbers", "What to build first and what can wait", "1-hour session and a written plan"] },
+      time: { es: "1 semana", en: "1 week" }
+    },
+    {
+      id: "qa", icon: "check", price: "qa",
+      title: { es: "Calidad y agentes de IA para equipos", en: "Quality and AI agents for teams" },
+      desc: { es: "Para empresas que quieren menos errores y entregar más rápido.", en: "For companies that want fewer bugs and faster delivery." },
+      items: { es: ["Pruebas automáticas con Playwright y Cypress", "Agentes de IA con revisión humana", "Piloto sobre un flujo real de tu equipo"], en: ["Automated tests with Playwright and Cypress", "AI agents with human review", "Pilot on a real flow of your team"] },
+      time: { es: "2 a 3 semanas el piloto", en: "2 to 3 weeks for the pilot" }
     }
+  ],
+
+  /* ---------- Cómo trabajamos ---------- */
+  process: [
+    { title: { es: "Conversamos", en: "We talk" }, desc: { es: "Me cuentas qué necesitas por WhatsApp o en una llamada de 30 minutos. Sin costo.", en: "Tell me what you need on WhatsApp or in a 30-minute call. Free." } },
+    { title: { es: "Propuesta con precio cerrado", en: "Fixed-price proposal" }, desc: { es: "Te mando qué incluye, cuánto cuesta y cuándo está listo. Sin sorpresas.", en: "I send what's included, the price, and the delivery date. No surprises." } },
+    { title: { es: "Construcción con avances", en: "Build with weekly progress" }, desc: { es: "Cada semana ves y pruebas lo que va quedando.", en: "Every week you see and try what's ready." } },
+    { title: { es: "Entrega y soporte", en: "Delivery and support" }, desc: { es: "Lo publico, te explico cómo usarlo y queda soporte por 30 días.", en: "I publish it, show you how to use it, and you get 30 days of support." } }
+  ],
+
+  /* ---------- Preguntas frecuentes ---------- */
+  faq: [
+    { q: { es: "¿Cómo se paga?", en: "How do payments work?" }, a: { es: "50 % para empezar y 50 % al entregar, por transferencia o depósito, en quetzales o dólares. En proyectos largos se paga por etapas.", en: "50% to start and 50% on delivery, by bank transfer, in quetzales or US dollars. Longer projects are paid in stages." } },
+    { q: { es: "¿Cuánto tarda?", en: "How long does it take?" }, a: { es: "Cada paquete dice su tiempo. Al aceptar la propuesta te doy una fecha de entrega y avances cada semana.", en: "Each package lists its timeline. When you accept the proposal you get a delivery date and weekly updates." } },
+    { q: { es: "¿Qué pasa después de la entrega?", en: "What happens after delivery?" }, a: { es: "Tienes 30 días de soporte para arreglos. Después puedes contratar mantenimiento mensual para cambios, copias de seguridad y actualizaciones.", en: "You get 30 days of support for fixes. After that you can hire monthly maintenance for changes, backups, and updates." } },
+    { q: { es: "¿El código es mío?", en: "Do I own the code?" }, a: { es: "Sí. Al terminar de pagar te entrego el código, los accesos y las cuentas a tu nombre.", en: "Yes. Once paid in full you get the code, the access, and the accounts in your name." } },
+    { q: { es: "No sé bien qué necesito, ¿igual me ayudas?", en: "I'm not sure what I need. Can you still help?" }, a: { es: "Sí. Escríbeme lo que quieres resolver y te digo qué opción conviene, aunque sea la más sencilla.", en: "Yes. Tell me what you want to solve and I'll tell you which option fits, even if it's the simplest one." } }
   ],
 
   /* ---------- Pipeline local-qa-flow (fases genéricas) ---------- */
@@ -284,29 +366,102 @@ window.DR = {
       id: "tatocine", featured: true,
       name: "TatoCine",
       repo: "https://github.com/r1h1/tatocine-streaming",
-      kind: { es: "Open source · GPLv3", en: "Open source · GPLv3" },
+      live: "https://tatocine.pages.dev",
+      kind: { es: "Producto propio · Open source", en: "Own product · Open source" },
       start: 2026, period: "2026",
-      stats: [{ value: 3004, label: "3,004", key: "projects.users" }, { value: 10, label: "+10", key: "projects.countries" }],
+      stats: [
+        { label: "10,000+", key: "projects.active", ic: "users" },
+        { label: "589", key: "projects.dailyBack", ic: "check" },
+        { label: "24", key: "projects.countries", ic: "globe" }
+      ],
       desc: {
-        es: "App web gratuita para explorar películas, series y anime en móvil, PC y Smart TV. Sin cuentas ni backend: todo vive en el dispositivo del usuario.",
-        en: "Free web app to explore movies, series, and anime on mobile, desktop, and Smart TV. No accounts or backend: everything lives on the user's device."
+        es: "Plataforma para descubrir películas, series y anime que creció de boca en boca hasta más de 10,000 personas en 24 países. Un solo código funciona como web instalable y como app para Google TV, Android, Windows, Mac y iPhone.",
+        en: "A platform to discover movies, series, and anime that grew by word of mouth to more than 10,000 people in 24 countries. One codebase runs as an installable web app and as an app for Google TV, Android, Windows, Mac, and iPhone."
       },
       highlights: {
-        es: ["PWA instalable y offline", "Perfiles con PIN y control parental", "25 pruebas E2E con Playwright"],
-        en: ["Installable offline PWA", "PIN profiles and parental controls", "25 Playwright E2E tests"]
+        es: ["Un solo código para web, TV, celular y computadora", "Asistente de voz con IA que recomienda qué ver", "Se usa con el control remoto de la TV, también en TVs de 2018", "Perfiles con PIN y control parental, sin cuentas ni servidor", "Versiones nuevas de todas las apps publicadas en minutos", "Pruebas automáticas con Playwright antes de cada versión"],
+        en: ["One codebase for web, TV, phone, and computer", "AI voice assistant that recommends what to watch", "Works with the TV remote, even on 2018 TVs", "PIN profiles and parental controls, no accounts or server", "New versions of every app shipped in minutes", "Automated Playwright tests before every release"]
       },
-      stack: ["JavaScript", "PWA", "TMDB API", "Playwright"],
+      stack: ["JavaScript", "PWA", "Android TV", "Electron", "Swift", "Playwright"],
       img: "assets/img/tatocine", imgMobile: "assets/img/tatocine-mobile-300"
     },
     {
+      id: "tutuqui",
+      name: "TuTuQui",
+      kind: { es: "App de finanzas · Personas y negocios", en: "Finance app · People and businesses" },
+      start: 2026, period: "2026",
+      desc: {
+        es: "Finanzas personales y de negocio en una sola app. Anota sola los pagos hechos con Apple Pay, separa cuentas y tarjetas, y dice cuánto puedes gastar hoy.",
+        en: "Personal and business finances in one app. It logs Apple Pay payments on its own, keeps accounts and cards apart, and tells you how much you can spend today."
+      },
+      highlights: {
+        es: ["iPhone, Android y web", "7 idiomas, incluidos 4 idiomas mayas", "Inventario y ventas para negocios"],
+        en: ["iPhone, Android, and web", "7 languages, including 4 Mayan languages", "Inventory and sales for businesses"]
+      },
+      tagline: { es: "Tu dinero, claro y al día", en: "Your money, clear and up to date" },
+      stack: ["React Native", "TypeScript", "Node.js", "PostgreSQL"],
+      icon: "chart", platforms: { es: "iPhone · Android · Web", en: "iPhone · Android · Web" }
+    },
+    {
+      id: "tinitravel",
+      name: "TiniTravel",
+      kind: { es: "App de viajes · De pago", en: "Travel app · Paid" },
+      start: 2026, period: "2026",
+      desc: {
+        es: "Organiza el viaje completo: importa boletos, arma el itinerario y sigue vuelos en vivo para avisar a la familia. Se vende con pago único.",
+        en: "Plans the whole trip: imports tickets, builds the itinerary, and tracks flights live to keep family updated. Sold as a one-time purchase."
+      },
+      tagline: { es: "Todo el viaje en una app", en: "The whole trip in one app" },
+      highlights: {
+        es: ["Importa boletos y arma el itinerario", "Seguimiento de vuelos en vivo", "App de pago único"],
+        en: ["Imports tickets and builds the itinerary", "Live flight tracking", "One-time purchase app"]
+      },
+      stack: ["JavaScript", "iOS", "Android", "PWA"],
+      icon: "globe", platforms: { es: "iPhone · Android · Web", en: "iPhone · Android · Web" }
+    },
+    {
+      id: "utzscan",
+      name: "UtzScan",
+      kind: { es: "Productividad · PDF", en: "Productivity · PDF" },
+      start: 2026, period: "2026",
+      desc: {
+        es: "Escanea documentos con la cámara, firma PDF y los protege con contraseña, todo en el teléfono y sin subir archivos a internet.",
+        en: "Scans documents with the camera, signs PDFs, and protects them with a password, all on the phone without uploading files."
+      },
+      tagline: { es: "Escanea y firma en el teléfono", en: "Scan and sign on your phone" },
+      highlights: {
+        es: ["Escáner con la cámara", "Firma y protección de PDF", "Todo queda en el aparato"],
+        en: ["Camera scanner", "PDF signing and protection", "Everything stays on the device"]
+      },
+      stack: ["JavaScript", "pdf.js", "iOS", "Android"],
+      icon: "check", platforms: { es: "iPhone · Android · Mac", en: "iPhone · Android · Mac" }
+    },
+    {
+      id: "soundto", personal: true,
+      name: "SoundTo",
+      kind: { es: "Proyecto personal · Arquitectura sin nube", en: "Personal project · Cloud-free architecture" },
+      start: 2026, period: "2026",
+      desc: {
+        es: "Reproductor de música que lleva su propio servidor dentro del teléfono: la app se sirve a sí misma desde el aparato y funciona sin internet ni nube. La base para apps que no dependen de un servidor externo.",
+        en: "A music player that carries its own server inside the phone: the app serves itself from the device and works without internet or cloud. The groundwork for apps that don't depend on an external server."
+      },
+      highlights: {
+        es: ["Microservidor dentro de la app: Python en Android, Swift en iPhone", "La misma interfaz en iPhone, iPad y Mac", "Letras sincronizadas y caché de portadas en el aparato", "Arranque estable aun con ahorro de batería", "Widgets en iPhone"],
+        en: ["Micro-server inside the app: Python on Android, Swift on iPhone", "The same interface on iPhone, iPad, and Mac", "Synced lyrics and on-device cover cache", "Stable startup even in Low Power Mode", "iPhone widgets"]
+      },
+      tagline: { es: "Su propio servidor, dentro del teléfono", en: "Its own server, inside the phone" },
+      stack: ["Python", "Flask", "Swift", "Kotlin", "JavaScript"],
+      icon: "server", platforms: { es: "iPhone · Android · Mac", en: "iPhone · Android · Mac" }
+    },
+    {
       id: "tatotv",
-      name: "TatoTV",
+      name: "EnderTV",
       repo: "https://github.com/r1h1/tatofutbol",
       kind: { es: "Open source · Deportes en vivo", en: "Open source · Live sports" },
       start: 2026, period: "2026",
       desc: {
-        es: "Agenda deportiva en vivo con 12 deportes, marcadores y horarios en tu zona. Web estática con funciones Edge, sin servidor propio.",
-        en: "Live sports schedule with 12 sports, scores, and local times. Static site with Edge functions, no server of its own."
+        es: "Agenda deportiva en vivo con 12 deportes, marcadores y horarios en tu zona, en la web y en Android TV. Web estática con funciones Edge, sin servidor propio.",
+        en: "Live sports schedule with 12 sports, scores, and local times, on the web and Android TV. Static site with Edge functions, no server of its own."
       },
       stack: ["JavaScript", "Vercel Edge", "HLS.js", "PWA"],
       img: "assets/img/tatotv"

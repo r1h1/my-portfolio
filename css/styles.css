@@ -240,6 +240,48 @@ h3 { font-size: 1.08rem; line-height: 1.3; font-weight: 650; letter-spacing: -0.
 .service-cta span { border-bottom: 1px solid var(--line-strong); transition: border-color .25s; }
 .service-cta:hover span { border-color: var(--ink); }
 
+
+/* ---------- Paquetes y precios ---------- */
+.section-lead { color: var(--muted); max-width: 60ch; }
+.pkg .ticks { margin-bottom: 4px; }
+.price { display: flex; align-items: baseline; flex-wrap: wrap; margin: 0 0 16px; padding: 12px 14px; border-radius: var(--r-md); background: var(--lime-soft); }
+.price-from { font-size: .8rem; font-weight: 650; text-transform: uppercase; letter-spacing: .06em; color: var(--lime-ink); margin-right: 8px; }
+.price strong { font-size: 1.55rem; line-height: 1.1; letter-spacing: -0.02em; margin-right: 8px; }
+.price-usd { font-size: .88rem; color: var(--muted); }
+.pkg-time { display: flex; align-items: center; margin-top: 14px; font-size: .86rem; color: var(--muted); }
+.pkg-time .ic { width: 16px; height: 16px; margin-right: 6px; }
+.pkg-cta { margin-top: auto; align-self: flex-start; }
+.pkg .pkg-time + .pkg-cta, .pkg .ticks + .pkg-cta { margin-top: 18px; }
+.pkg-cta .ic { color: inherit; }
+
+/* ---------- Proyecto sin captura ---------- */
+.project-ph {
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end;
+  min-height: 170px; padding: 18px; border-radius: 14px; background: var(--ink); color: var(--white);
+}
+.project-ph .ic { width: 30px; height: 30px; color: var(--lime); margin-bottom: auto; }
+.ph-name { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; margin-top: 26px; }
+.ph-plat { font-size: .82rem; color: var(--muted-dark); margin-top: 4px; }
+.project-ticks { margin: 12px 0 4px; }
+.lock-note { display: inline-flex; align-items: center; }
+.lock-note .ic { width: 14px; height: 14px; margin-right: 6px; }
+
+/* ---------- Proceso ---------- */
+.grid-steps { display: grid; grid-gap: var(--gap); }
+.step h3 { margin: 10px 0 6px; }
+.step p { color: var(--muted); font-size: .93rem; }
+.step-n { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--lime); font-weight: 700; font-size: .85rem; }
+
+/* ---------- Preguntas ---------- */
+.faq-list { margin-top: 8px; }
+.faq-item { border-top: 1px solid var(--line); }
+.faq-item:last-child { border-bottom: 1px solid var(--line); }
+.faq-item summary { display: flex; align-items: center; justify-content: space-between; min-height: 52px; padding: 12px 2px; cursor: pointer; font-weight: 600; list-style: none; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary .ic { margin-left: 12px; transition: transform .25s var(--ease); }
+.faq-item[open] summary .ic { transform: rotate(45deg); }
+.faq-item p { padding: 0 2px 16px; color: var(--muted); max-width: 70ch; }
+
 /* ---------- About ---------- */
 .about-text { color: #2B2E2B; max-width: 62ch; }
 .facts { margin: 0; }
@@ -415,7 +457,7 @@ a.contact-chip:hover { border-color: var(--lime); background: var(--ink-2); }
   .hide-sm { display: inline-flex; }
   .actions .btn, .contact-actions .btn { flex: 0 0 auto; }
   .proof { grid-template-columns: repeat(4, 1fr); }
-  .grid-services, .grid-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-services, .grid-projects, .grid-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .flow { grid-template-columns: repeat(4, 1fr); }
   .contact-chips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pipe { padding: 34px 30px; }
@@ -427,6 +469,7 @@ a.contact-chip:hover { border-color: var(--lime); background: var(--ink-2); }
    ========================================================= */
 @media (min-width: 768px) {
   .case { grid-template-columns: 1.25fr 1fr; }
+  .case-stats { grid-template-columns: repeat(3, 1fr); }
   .case-visual { padding: 34px 26px 48px; display: flex; align-items: center; }
   .phone { right: 20px; bottom: 22px; }
   .case-body { padding: 32px; }
@@ -465,7 +508,8 @@ a.contact-chip:hover { border-color: var(--lime); background: var(--ink-2); }
 
   .photo { height: auto; min-height: 100%; }
   .span-6 { grid-column: span 6; }
-  .grid-services { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .grid-services { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .grid-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .grid-projects { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .grid-exp { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 

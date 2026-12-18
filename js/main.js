@@ -77,6 +77,7 @@
     $("#wa-main").href = safeUrl(waLink());
     $("#mail-main").href = safeUrl(mailLink());
     $("#pipe-cta").href = safeUrl(waLink("qa-claude-pipeline"));
+    var hw = $("#hero-wa"); if (hw) hw.href = safeUrl(waLink());
   }
 
   // Idioma del navegador/dispositivo: español si alguno de sus idiomas preferidos es «es-*»; si no, inglés.
@@ -99,18 +100,48 @@
   }
 
   /* ---------- Render ---------- */
+  // Precio de un paquete: quetzales y su equivalente en dólares (redondeado a 5). Todo sale de D.pricing.
+  function fmtNum(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function priceOf(key) {
+    var q = D.pricing[key]; if (!q) return null;
+    return { q: "Q" + fmtNum(q), usd: "US$" + fmtNum(Math.round(q / D.pricing.usdRate / 5) * 5) };
+  }
+  function waPkg(title) {
+    return "https://wa.me/" + C.whatsapp + "?text=" + encodeURIComponent(t("wa.pkg") + title + t("wa.pkgEnd"));
+  }
+
   function renderServices() {
     var box = $("#services-grid");
     box.innerHTML = D.services.map(function (s) {
-      return '<article class="card service" data-reveal>' +
+      var pr = priceOf(s.price), title = L(s.title);
+      return '<article class="card service pkg" id="pkg-' + esc(s.id) + '" data-reveal>' +
         '<span class="service-ic">' + icon(s.icon) + "</span>" +
-        "<h3>" + esc(L(s.title)) + "</h3>" +
+        "<h3>" + esc(title) + "</h3>" +
         '<p class="service-desc">' + esc(L(s.desc)) + "</p>" +
+        (pr ? '<p class="price"><span class="price-from">' + esc(t("services.from")) + '</span><strong>' + esc(pr.q) + '</strong><span class="price-usd">' + esc(pr.usd) + "</span></p>" : "") +
         '<ul class="ticks">' + L(s.items).map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>" +
-        ext(waLink(L(s.title)), icon("whatsapp") + "<span>" + esc(t("services.cta")) + "</span>", "service-cta") +
+        (s.time ? '<p class="pkg-time">' + icon("clock") + "<span>" + esc(t("services.time")) + ": " + esc(L(s.time)) + "</span></p>" : "") +
+        ext(waPkg(title), icon("whatsapp") + "<span>" + esc(t("services.cta")) + "</span>", "btn btn-primary btn-sm pkg-cta") +
         "</article>";
     }).join("");
     stagger(box);
+  }
+
+  function renderProcess() {
+    var box = $("#process-list"); if (!box) return;
+    box.innerHTML = D.process.map(function (p, i) {
+      return '<li class="card step" data-reveal><span class="step-n">' + pad2(i + 1) + "</span>" +
+        "<h3>" + esc(L(p.title)) + "</h3><p>" + esc(L(p.desc)) + "</p></li>";
+    }).join("");
+    stagger(box);
+  }
+
+  function renderFaq() {
+    var box = $("#faq-list"); if (!box) return;
+    box.innerHTML = D.faq.map(function (f) {
+      return '<details class="faq-item"><summary><span>' + esc(L(f.q)) + "</span>" + icon("plus") + "</summary>" +
+        "<p>" + esc(L(f.a)) + "</p></details>";
+    }).join("");
   }
 
   var flowTimer = null, flowIdx = -1, flowVisible = false;
@@ -193,14 +224,14 @@
             '<p class="badge badge-accent">' + esc(t("projects.case")) + "</p>" +
             "<h3>" + esc(name) + "</h3>" +
             '<p class="case-kind">' + esc(L(feat.kind)) + " · " + esc(feat.period) + "</p>" +
-            '<ul class="case-stats">' +
-              '<li><span class="ic-wrap">' + icon("users") + '</span><strong>' + esc(feat.stats[0].label) + "</strong><span>" + esc(t(feat.stats[0].key)) + "</span></li>" +
-              '<li><span class="ic-wrap">' + icon("globe") + '</span><strong>' + esc(feat.stats[1].label) + "</strong><span>" + esc(t(feat.stats[1].key)) + "</span></li>" +
-            "</ul>" +
+            '<ul class="case-stats">' + feat.stats.map(function (st) {
+              return '<li><span class="ic-wrap">' + icon(st.ic || "users") + '</span><strong>' + esc(st.label) + "</strong><span>" + esc(t(st.key)) + "</span></li>";
+            }).join("") + "</ul>" +
             '<p class="case-desc">' + esc(L(feat.desc)) + "</p>" +
             '<ul class="ticks">' + L(feat.highlights).map(function (h) { return "<li>" + esc(h) + "</li>"; }).join("") + "</ul>" +
             stackList(feat.stack) +
-            '<div class="case-foot">' + ext(feat.repo, icon("github") + "<span>" + esc(t("projects.repo")) + "</span>", "btn btn-primary") +
+            '<div class="case-foot">' + (feat.live ? ext(feat.live, "<span>" + esc(t("projects.live")) + "</span>" + icon("external"), "btn btn-primary") : "") +
+            ext(feat.repo, icon("github") + "<span>" + esc(t("projects.repo")) + "</span>", feat.live ? "btn btn-ghost" : "btn btn-primary") +
             '<span class="tiny">' + esc(t("projects.statsNote")) + "</span></div>" +
           "</div>" +
         "</article>";
@@ -209,14 +240,20 @@
     var grid = $("#projects-grid");
     grid.innerHTML = rest.map(function (p) {
       var name = L(p.name);
+      var visual = p.img ? shot(p.img, t("projects.shot") + " " + name, p.imgContain ? "shot-contain" : "")
+        : '<div class="project-ph" aria-hidden="true">' + icon(p.icon || "code") + '<span class="ph-name">' + esc(L(p.tagline) || name) + "</span>" +
+          (p.platforms ? '<span class="ph-plat">' + esc(L(p.platforms)) + "</span>" : "") + "</div>";
+      var foot = p.repo ? ext(p.repo, icon("github") + "<span>" + esc(t("projects.repo")) + "</span>", "btn btn-ghost btn-sm")
+        : '<span class="tiny lock-note">' + icon("lock") + "<span>" + esc(t(p.personal ? "projects.personal" : "projects.privateOwn")) + "</span></span>";
+      var hl = p.highlights ? '<ul class="ticks project-ticks">' + L(p.highlights).map(function (h) { return "<li>" + esc(h) + "</li>"; }).join("") + "</ul>" : "";
       return '<article class="card project" id="p-' + esc(p.id) + '" data-reveal>' +
-        shot(p.img, t("projects.shot") + " " + name, p.imgContain ? "shot-contain" : "") +
+        visual +
         '<div class="project-body">' +
           '<div class="project-head"><h3>' + esc(name) + '</h3><span class="date-pill">' + esc(p.period) + "</span></div>" +
           '<p class="project-kind">' + esc(L(p.kind)) + "</p>" +
-          "<p>" + esc(L(p.desc)) + "</p>" +
+          "<p>" + esc(L(p.desc)) + "</p>" + hl +
           stackList(p.stack) +
-          '<div class="project-foot">' + ext(p.repo, icon("github") + "<span>" + esc(t("projects.repo")) + "</span>", "btn btn-ghost btn-sm") + "</div>" +
+          '<div class="project-foot">' + foot + "</div>" +
         "</div></article>";
     }).join("");
     stagger(grid, 90);
@@ -282,7 +319,7 @@
 
   /* ---------- Arranque ---------- */
   function renderAll(isUpdate) {
-    renderServices(); renderPipeline(); renderProjects(); renderExperience();
+    renderServices(); renderPipeline(); renderProjects(); renderProcess(); renderExperience(); renderFaq();
     renderSkills(); renderContact();
     if (isUpdate) { $$("[data-reveal]").forEach(function (el) { el.classList.add("is-in"); }); }
     else observeReveal(document);
