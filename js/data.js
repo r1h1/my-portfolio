@@ -473,7 +473,7 @@ window.DR = {
         en: ["Imports tickets and builds the itinerary", "Live flight tracking", "One-time purchase app"]
       },
       stack: ["JavaScript", "iOS", "Android", "PWA"],
-      img: { es: "assets/img/tinitravel-es", en: "assets/img/tinitravel-en" }
+      img: { es: "assets/img/tinitravel-es-v2", en: "assets/img/tinitravel-en-v2" }
     },
     {
       id: "utzscan",
