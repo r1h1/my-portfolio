@@ -60,7 +60,7 @@ window.DR = {
 
       "about.kicker": "Sobre mí",
       "about.title": "Vengo de QA, y se nota en lo que entrego.",
-      "about.text": "Soy ingeniero en sistemas y llevo más de 6 años en tecnología, casi todos haciendo QA en salud, fintech y banca. Por eso entrego con pruebas automáticas y evidencia, no con un «ya quedó».",
+      "about.text": "Soy ingeniero en sistemas y casi toda mi carrera ha sido QA. Por eso entrego con pruebas automáticas y evidencia, no con un «ya quedó».",
       "about.sectors": "Sectores",
       "about.sectorsVal": "Healthtech · Fintech · Banca · Industria",
       "about.langs": "Idiomas",
@@ -89,9 +89,12 @@ window.DR = {
       "projects.shot": "Captura de pantalla de",
 
       "exp.kicker": "Trayectoria",
-      "exp.title": "Experiencia",
+      "exp.title": "Qué he resuelto en cada empresa",
       "exp.parallel": "Paralelo",
       "exp.current": "Actual",
+      "exp.problem": "Problema",
+      "exp.did": "Qué hice",
+      "exp.how": "Resultado",
 
       "skills.kicker": "Stack",
       "skills.title": "Tecnologías por área",
@@ -120,23 +123,24 @@ window.DR = {
       "services.cases": "Ejemplos a la medida",
       "services.diag": "El diagnóstico de tu proceso va incluido en el piloto.",
       "hero.areas": "Lo que hago",
-      "sol.kicker": "Flujos con agentes",
-      "sol.title": "Tu equipo de sistemas, con agentes y una revisión senior",
-      "sol.lead": "Pago único por flujo. Lo dejo funcionando en tu equipo y conectado a tus herramientas.",
-      "sol.link": "Ver los flujos con agentes",
+      "sol.kicker": "Flujos con IA",
+      "sol.title": "Flujos potenciados con IA para empresas",
+      "sol.lead": "Pago único por flujo, con la implementación incluida.",
+      "sol.link": "Ver los flujos con IA",
       "nav.flows": "Flujos",
-      "flow.badge": "El más completo",
-      "flow.name": "Flujo QA-Dev-Code",
-      "flow.sub": "Todo en uno: un departamento de sistemas completo",
-      "flow.lead": "Desarrollo, QA, pentesting del mismo código y revisión de UX/UI y diseño, coordinados, con una persona senior que decide qué sale.",
+      "flow.badge": "Todo en uno",
+      "flow.name": "Departamento de sistemas completo",
+      "flow.sub": "Los 7 flujos conectados en tu equipo",
+      "flow.lead": "Producto, planificación, desarrollo, QA, pentesting, diseño e investigación trabajando juntos. Una persona senior decide qué sale.",
       "flow.once": "Pago único",
-      "flow.anchorA": "Desarrollo y QA por separado:",
-      "flow.anchorB": "Aquí además van pentesting, UX/UI y revisión senior.",
-      "flow.cta": "Quiero el flujo completo",
+      "flow.anchorA": "Por separado, los 7 flujos suman",
+      "flow.anchorB": "Después, mantenimiento opcional:",
+      "flow.cta": "Quiero el departamento completo",
+      "flow.incl": "Incluye",
       "dev.par": "En paralelo, sobre el mismo cambio",
-      "flows.title": "O empieza con un solo flujo",
+      "flows.title": "O elige un flujo",
       "incl.title": "Incluido en todos los flujos",
-      "incl.note": "El consumo de IA va aparte, con estimado antes de empezar. Funciona con Claude Pro; para el máximo rendimiento, con Max. Mantenimiento mensual opcional.",
+      "incl.note": "El consumo de IA va aparte, con estimado antes de empezar. Funciona con Claude Pro; para el máximo rendimiento, con Max.",
       "dev.n1": "Requisito",
       "dev.n2": "Código",
       "dev.n3": "QA",
@@ -194,7 +198,7 @@ window.DR = {
 
       "about.kicker": "About",
       "about.title": "I come from QA, and it shows in what I ship.",
-      "about.text": "I'm a systems engineer with 6+ years in tech, most of it in QA for healthcare, fintech, and banking. So I ship with automated tests and evidence, not a \"should be done.\"",
+      "about.text": "I'm a systems engineer and most of my career has been QA. So I ship with automated tests and evidence, not a \"should be done.\"",
       "about.sectors": "Sectors",
       "about.sectorsVal": "Healthtech · Fintech · Banking · Industry",
       "about.langs": "Languages",
@@ -223,9 +227,12 @@ window.DR = {
       "projects.shot": "Screenshot of",
 
       "exp.kicker": "Career",
-      "exp.title": "Experience",
+      "exp.title": "What I solved at each company",
       "exp.parallel": "Parallel",
       "exp.current": "Current",
+      "exp.problem": "Problem",
+      "exp.did": "What I did",
+      "exp.how": "Result",
 
       "skills.kicker": "Stack",
       "skills.title": "Technologies by area",
@@ -254,23 +261,24 @@ window.DR = {
       "services.cases": "Custom examples",
       "services.diag": "An assessment of your process is included in the pilot.",
       "hero.areas": "What I do",
-      "sol.kicker": "Agent workflows",
-      "sol.title": "Your software team, with agents and a senior review",
-      "sol.lead": "One-time fee per workflow. I set it up in your team, connected to your tools.",
-      "sol.link": "See the agent workflows",
+      "sol.kicker": "AI workflows",
+      "sol.title": "AI-powered workflows for companies",
+      "sol.lead": "One-time fee per workflow, setup included.",
+      "sol.link": "See the AI workflows",
       "nav.flows": "Workflows",
-      "flow.badge": "Most complete",
-      "flow.name": "QA-Dev-Code workflow",
-      "flow.sub": "All in one: a complete software department",
-      "flow.lead": "Development, QA, pentesting of the same code, and UX/UI and design review, coordinated, with a senior person deciding what ships.",
+      "flow.badge": "All in one",
+      "flow.name": "Complete software department",
+      "flow.sub": "All 7 workflows connected in your team",
+      "flow.lead": "Product, planning, development, QA, pentesting, design, and research working together. A senior person decides what ships.",
       "flow.once": "One-time fee",
-      "flow.anchorA": "Development and QA separately:",
-      "flow.anchorB": "This one also adds pentesting, UX/UI, and a senior review.",
-      "flow.cta": "I want the full workflow",
+      "flow.anchorA": "Bought separately, the 7 workflows add up to",
+      "flow.anchorB": "Afterward, optional maintenance:",
+      "flow.cta": "I want the full department",
+      "flow.incl": "Includes",
       "dev.par": "In parallel, on the same change",
-      "flows.title": "Or start with a single workflow",
+      "flows.title": "Or pick one workflow",
       "incl.title": "Included in every workflow",
-      "incl.note": "AI usage is billed separately, with an estimate before we start. It works with Claude Pro; for top performance, with Max. Monthly maintenance is optional.",
+      "incl.note": "AI usage is billed separately, with an estimate before we start. It works with Claude Pro; for top performance, with Max.",
       "dev.n1": "Requirement",
       "dev.n2": "Code",
       "dev.n3": "QA",
@@ -295,11 +303,13 @@ window.DR = {
     system: 8900,
     app: 18000,
     business: 1200,
-    flowAll: 8000,
+    flowAll: 10000,
     flowDev: 4500,
     flowQa: 4000,
+    flowSec: 4000,
     flowProduct: 3500,
     flowDesign: 3500,
+    flowAgile: 3000,
     flowResearch: 3000
   },
 
@@ -367,24 +377,30 @@ window.DR = {
   /* ---------- Preguntas frecuentes ---------- */
   faq: [
     { q: { es: "¿Mis datos quedan seguros con IA?", en: "Is my data safe with AI?" }, a: { es: "Uso la API comercial de Claude (Anthropic), que por defecto no entrena con tus datos. Cada agente ve solo lo que necesita.", en: "I use Claude's commercial API (Anthropic), which by default doesn't train on your data. Each agent sees only what it needs." } },
-    { q: { es: "¿Qué pago después del piloto?", en: "What do I pay after the pilot?" }, a: { es: "Nada obligatorio: el mantenimiento mensual es opcional y te entrego todo documentado. El consumo de la IA va aparte, con estimado antes de empezar.", en: "Nothing required: monthly maintenance is optional and everything is handed over documented. AI usage is billed separately, with an estimate up front." } },
+    { q: { es: "¿Qué pago después del piloto?", en: "What do I pay after the pilot?" }, a: { es: "Nada obligatorio: el mantenimiento mensual es opcional y te entrego todo documentado.", en: "Nothing required: monthly maintenance is optional and everything is handed over documented." } },
     { q: { es: "¿Trabajas con empresas fuera de Guatemala?", en: "Do you work with companies outside Guatemala?" }, a: { es: "Sí, en remoto, en español o en inglés. Cobro en dólares o en quetzales.", en: "Yes, remotely, in English or Spanish. I invoice in US dollars or quetzales." } },
     { q: { es: "¿Y si ya usamos otro proveedor de IA?", en: "What if we already use another AI provider?" }, a: { es: "Me adapto. Trabajo sobre todo con Claude, pero también con OpenAI y otros modelos.", en: "I adapt. I mostly work with Claude, but also with OpenAI and other models." } },
     { q: { es: "No sé bien qué necesito, ¿igual me ayudas?", en: "I'm not sure what I need. Can you still help?" }, a: { es: "Sí. Cuéntame qué quieres resolver y te digo qué conviene, aunque sea lo más sencillo.", en: "Yes. Tell me what you want to solve and I'll tell you which option fits, even if it's the simplest one." } }
   ],
 
-  /* ---------- Flujos con agentes (mismo catálogo y precios que MiniByte Studios) ---------- */
+  /* ---------- Flujos potenciados con IA (mismo catálogo y precios que MiniByte Studios, v2) ---------- */
   flows: {
+    includes: {
+      es: ["Implementación en tu equipo y conexión con tus herramientas", "Mantenimiento y seguimiento de uso durante 1 mes", "Entrenamiento y capacitación constante ese mes"],
+      en: ["Setup in your team, connected to your tools", "Maintenance and usage follow-up for 1 full month", "Training and ongoing coaching throughout that month"]
+    },
     items: [
-      { price: "flowDev", name: { es: "Solo desarrollo", en: "Development only" }, tag: "dev-claude-pipeline", desc: { es: "Agentes que escriben código con pruebas desde el inicio.", en: "Agents that write code with tests from the start." } },
-      { price: "flowQa", name: { es: "Solo QA", en: "QA only" }, tag: "qa-claude-pipeline · 12", desc: { es: "Del requisito a la evidencia: casos, Playwright y seguridad.", en: "From requirement to evidence: test cases, Playwright, and security." } },
-      { price: "flowProduct", name: { es: "Producto", en: "Product" }, tag: "TDD · BDD", desc: { es: "Requerimientos formales, historias con criterios de aceptación, PRD y escenarios Gherkin antes del código.", en: "Formal requirements, user stories with acceptance criteria, PRDs, and Gherkin scenarios before the code." } },
-      { price: "flowDesign", name: { es: "Diseño", en: "Design" }, tag: "UX/UI · WCAG", desc: { es: "Sistema de diseño, accesibilidad, textos y contraste en cada pantalla.", en: "Design system, accessibility, copy, and contrast on every screen." } },
-      { price: "flowResearch", name: { es: "Investigación de producto", en: "Product research" }, tag: "Discovery", desc: { es: "Entrevistas, competencia, segmentos y prioridades.", en: "Interviews, competitors, segments, and priorities." } }
+      { price: "flowDev", name: { es: "Desarrollo", en: "Development" }, tag: "dev-claude-pipeline", desc: { es: "Código con pruebas desde el inicio.", en: "Code with tests from the start." } },
+      { price: "flowQa", name: { es: "QA", en: "QA" }, tag: "qa-claude-pipeline · 12", desc: { es: "Del requisito a la evidencia, con Playwright.", en: "From requirement to evidence, with Playwright." } },
+      { price: "flowSec", name: { es: "Pentesting y seguridad", en: "Pentesting and security" }, tag: "Red team", desc: { es: "Ataca tu propio código antes que nadie.", en: "Attacks your own code before anyone else does." } },
+      { price: "flowProduct", name: { es: "Producto", en: "Product" }, tag: "TDD · BDD", desc: { es: "Requerimientos, historias, PRD y escenarios Gherkin antes del código.", en: "Requirements, user stories, PRDs, and Gherkin scenarios before the code." } },
+      { price: "flowDesign", name: { es: "Diseño", en: "Design" }, tag: "UX/UI · WCAG", desc: { es: "Sistema de diseño y accesibilidad en cada pantalla.", en: "Design system and accessibility on every screen." } },
+      { price: "flowAgile", name: { es: "Planificación ágil", en: "Agile planning" }, tag: "Scrum · Kanban", desc: { es: "Backlog, sprints y reportes de estado.", en: "Backlog, sprints, and status reports." } },
+      { price: "flowResearch", name: { es: "Investigación de producto", en: "Product research" }, tag: "Discovery", desc: { es: "Entrevistas, competencia y prioridades.", en: "Interviews, competitors, and priorities." } }
     ],
     incl: {
-      es: ["Trazabilidad en Jira, Zephyr, Bitbucket o GitHub: cada hallazgo abre su bug con evidencia, de requisito a prueba, bug y corrección", "Reportes de avance y de calidad", "Se adapta a Scrum, Kanban o cascada", "Ambientes controlados y revisión humana"],
-      en: ["Traceability in Jira, Zephyr, Bitbucket, or GitHub: every finding opens its own bug with evidence, from requirement to test, bug, and fix", "Progress and quality reports", "Fits Scrum, Kanban, or waterfall", "Controlled environments and human review"]
+      es: ["Cada hallazgo abre su bug con evidencia en Jira, Zephyr, Bitbucket o GitHub: requisito, prueba, bug y corrección quedan enlazados", "Reportes de avance y de calidad", "Se adapta a Scrum, Kanban o cascada", "Revisión humana en ambientes controlados"],
+      en: ["Every finding opens its own bug with evidence in Jira, Zephyr, Bitbucket, or GitHub: requirement, test, bug, and fix stay linked", "Progress and quality reports", "Fits Scrum, Kanban, or waterfall", "Human review in controlled environments"]
     }
   },
 
@@ -506,58 +522,52 @@ window.DR = {
     }
   ],
 
-  /* ---------- Experiencia ---------- */
+  /* ---------- Experiencia: cada lugar como caso (problema → qué mejoré → cómo). Sin fechas. ---------- */
   experience: [
     {
-      company: "Osigu", role: "QA Engineer II | SDET", start: 2024.06, current: true,
-      period: { es: "Jun 2024 – Hoy", en: "Jun 2024 – Now" },
+      company: "Osigu", role: "QA Engineer II | SDET", current: true,
       meta: { es: "Healthtech · Remoto", en: "Healthtech · Remote" },
-      points: {
-        es: ["Pipeline de QA multiagente con Claude; pruebas E2E de APIs y PostgreSQL en AWS."],
-        en: ["Multi-agent QA pipeline with Claude; E2E testing of APIs and PostgreSQL on AWS."]
-      },
-      tags: ["Playwright", "PostgreSQL", "AWS", "Claude", "MCP"]
+      problem: { es: "El equipo de QA necesitaba trabajo autónomo y generar casos de prueba más rápido.", en: "The QA team needed autonomous work and faster test case generation." },
+      did: { es: "Implementé pipelines de IA que trabajan solos y generan los casos de prueba.", en: "I built AI pipelines that work on their own and generate the test cases." },
+      how: { es: "Creé Osigu QA Studio, app para Windows y Linux que gestiona el trabajo del equipo y ejecuta los pipelines de forma visual.", en: "I built Osigu QA Studio, a Windows and Linux app that manages the team's work and runs the pipelines visually." },
+      tags: ["Playwright", "Claude", "AWS"]
     },
     {
-      company: { es: "Independiente", en: "Independent" }, role: "Freelance · Full Stack", start: 2025.01, current: true, parallel: true,
-      period: { es: "Ene 2025 – Hoy", en: "Jan 2025 – Now" },
-      meta: { es: "Medio tiempo · En paralelo", en: "Part time · Alongside" },
-      points: {
-        es: ["Software a medida para pequeñas empresas: APIs en C# .NET y frontends en JavaScript."],
-        en: ["Custom software for small businesses: C# .NET APIs and JavaScript frontends."]
-      },
-      tags: ["C# .NET", "JavaScript", "SQL"]
-    },
-    {
-      company: "Productos B&B", role: "Full Stack Developer", start: 2023.10,
-      period: { es: "Oct 2023 – Jun 2024", en: "Oct 2023 – Jun 2024" },
-      meta: { es: "Industria · Presencial", en: "Industry · On-site" },
-      points: {
-        es: ["Software interno integrado a Microsoft NAV: ~80 % menos procesos en papel."],
-        en: ["Internal software integrated with Microsoft NAV: ~80% fewer paper processes."]
-      },
-      tags: ["C# .NET", "SOAP", "SQL Server"]
-    },
-    {
-      company: "Bowtie Tech", role: "QA Engineer", start: 2022.06,
-      period: { es: "Jun 2022 – Oct 2023", en: "Jun 2022 – Oct 2023" },
+      company: "Bowtie Tech", role: "QA Engineer",
       meta: { es: "Fintech · Único QA · Remoto", en: "Fintech · Sole QA · Remote" },
-      points: { es: ["QA de apps móviles y web; automatización con Cypress y Postman."], en: ["Mobile and web QA; automation with Cypress and Postman."] },
+      problem: { es: "No había procesos de QA y la app estaba muy mal.", en: "There was no QA process and the app was in bad shape." },
+      did: { es: "Implementé el control de calidad completo, con QA de hardware y pruebas en vivo.", en: "I set up full quality control, including hardware QA and live testing." },
+      how: { es: "Los errores bajaron de 90 % a 35 %, y ese 35 % era ajeno al software: teléfonos de baja calidad o mala señal en sótanos.", en: "Errors dropped from 90% to 35%, and that 35% was outside the software: low-end phones or poor signal in basements." },
       tags: ["Cypress", "Postman", "Mobile"]
     },
     {
-      company: "Blanco Silva Consultoría", role: "Junior QA Analyst", start: 2021.07,
-      period: { es: "Jul 2021 – Jun 2022", en: "Jul 2021 – Jun 2022" },
+      company: "Productos B&B", role: "Full Stack Developer",
+      meta: { es: "Industria · Presencial", en: "Industry · On-site" },
+      problem: { es: "Despidos y bajas de personal se tramitaban en papel.", en: "Dismissals and staff exits were handled on paper." },
+      did: { es: "Firmas digitales y aprobaciones en cascada para las bajas.", en: "Digital signatures and cascading approvals for exits." },
+      how: { es: "90 % menos procesos en papel.", en: "90% fewer paper processes." },
+      tags: ["C# .NET", "SOAP", "SQL Server"]
+    },
+    {
+      company: "Tubac (Duferco)", role: "IT Assistant | Help Desk",
+      meta: { es: "Industria · Presencial", en: "Industry · On-site" },
+      problem: { es: "No había soporte técnico.", en: "There was no technical support." },
+      did: { es: "Creé una línea de soporte técnico segura para todos los usuarios.", en: "I set up a secure tech support line for every user." },
+      how: { es: "La automaticé con una intranet de tickets en PHP.", en: "I automated it with a PHP ticketing intranet." },
+      tags: ["PHP", "Soporte IT"]
+    },
+    {
+      company: "Blanco Silva Consultoría", role: "Junior QA Analyst",
       meta: { es: "Banca · Remoto", en: "Banking · Remote" },
-      points: { es: ["Pruebas funcionales y de regresión en sistemas bancarios."], en: ["Functional and regression testing on banking systems."] },
+      problem: { es: "Plataformas de tarjetas de crédito que debían rendir mejor.", en: "Credit card platforms that needed to perform better." },
+      did: { es: "Mejoré su rendimiento y uso, y la preactivación de tarjetas por huella.", en: "I improved their performance and usability, plus fingerprint card pre-activation." },
       tags: ["Regresión", "Jira"]
     },
     {
-      company: "Tubac (Duferco)", role: "IT Assistant | Help Desk", start: 2019.09,
-      period: { es: "Sep 2019 – Jul 2021", en: "Sep 2019 – Jul 2021" },
-      meta: { es: "Industria · Presencial", en: "Industry · On-site" },
-      points: { es: ["Soporte técnico e infraestructura IT."], en: ["Technical support and IT infrastructure."] },
-      tags: ["Soporte IT"]
+      company: { es: "Independiente", en: "Independent" }, role: "Freelance · Full Stack", current: true, parallel: true,
+      meta: { es: "Medio tiempo · En paralelo", en: "Part time · Alongside" },
+      did: { es: "Los proyectos de «Casos» y los pipelines de QA y desarrollo con agentes.", en: "The projects under \u201cWork\u201d and the agent-driven QA and dev pipelines." },
+      tags: ["C# .NET", "JavaScript", "Claude"]
     }
   ],
 

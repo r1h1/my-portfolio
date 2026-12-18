@@ -676,3 +676,27 @@ a.contact-chip:hover { border-color: var(--lime); background: var(--ink-2); }
   .flows-incl .ticks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-gap: 10px 26px; }
   .flows-incl .ticks li + li { margin-top: 0; }
 }
+
+/* Flujos v2 (18 dic 2026): lo que incluye el todo en uno, lista compacta de flujos y experiencia como casos */
+.flow-buy { margin-top: 22px; }
+.flow-incl-h { margin: 16px 0 8px; color: var(--lime); }
+.flow-includes li { color: var(--white); font-size: .92rem; }
+.flow-list { list-style: none; margin: 0; padding: 6px 22px; }
+.flow-row { display: -webkit-box; display: -webkit-flex; display: flex; -webkit-box-align: center; -webkit-align-items: center; align-items: center; -webkit-box-pack: justify; -webkit-justify-content: space-between; justify-content: space-between; padding: 16px 0; border-top: 1px solid var(--line); }
+.flow-row:first-child { border-top: 0; }
+.flow-row-main { min-width: 0; margin-right: 16px; }
+.flow-row .flow-tag { margin-bottom: 4px; }
+.flow-row h4 { margin: 0 0 2px; font-size: 1.05rem; }
+.flow-row-desc { margin: 0; color: var(--muted); font-size: .9rem; }
+.flow-row-price { margin: 0; text-align: right; white-space: nowrap; }
+.flow-row-price strong { display: block; font-size: 1.25rem; letter-spacing: -0.02em; }
+.flow-row-price span { font-size: .84rem; color: var(--muted); }
+.exp-case { margin: 0 0 12px; }
+.exp-case div + div { margin-top: 10px; }
+.exp-case dt { font-size: .74rem; font-weight: 650; text-transform: uppercase; letter-spacing: .06em; color: var(--lime-ink); }
+.exp-case dd { margin: 2px 0 0; font-size: .93rem; }
+@media (min-width: 1024px) {
+  .flow-buy { margin-top: 0; }
+  .flow-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-column-gap: 40px; padding: 8px 30px; }
+  .flow-row:nth-child(2) { border-top: 0; }
+}

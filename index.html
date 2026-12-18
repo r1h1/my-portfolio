@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#F1F2F1">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" type="image/webp" imagesrcset="assets/img/daniel-400.webp 400w, assets/img/daniel-640.webp 640w, assets/img/daniel-800.webp 800w" imagesizes="(min-width: 1024px) 290px, (min-width: 600px) 560px, calc(100vw - 32px)" fetchpriority="high">
-<link rel="stylesheet" href="css/styles.min.css?v=20">
+<link rel="stylesheet" href="css/styles.min.css?v=22">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Daniel Rivas — Automatización con IA, apps y sistemas para empresas">
 <meta property="og:description" content="Agentes de IA con Claude para el trabajo repetitivo de tu empresa, más apps, páginas web y sistemas a medida. Precio cerrado y avances cada semana.">
@@ -51,13 +51,15 @@
 "priceRange": "Q1,200 – Q18,000+",
 "hasOfferCatalog": {
 "@type": "OfferCatalog",
-"name": "Flujos con agentes",
+"name": "Flujos potenciados con IA",
 "itemListElement": [
-{ "@type": "Offer", "name": "Flujo QA-Dev-Code (todo en uno)", "price": "8000", "priceCurrency": "GTQ" },
+{ "@type": "Offer", "name": "Departamento de sistemas completo (los 7 flujos, 1 mes de implementación, mantenimiento y capacitación)", "price": "10000", "priceCurrency": "GTQ" },
 { "@type": "Offer", "name": "Flujo de desarrollo (dev-claude-pipeline)", "price": "4500", "priceCurrency": "GTQ" },
 { "@type": "Offer", "name": "Flujo de QA (qa-claude-pipeline)", "price": "4000", "priceCurrency": "GTQ" },
+{ "@type": "Offer", "name": "Flujo de pentesting y seguridad", "price": "4000", "priceCurrency": "GTQ" },
 { "@type": "Offer", "name": "Flujo de producto", "price": "3500", "priceCurrency": "GTQ" },
 { "@type": "Offer", "name": "Flujo de diseño", "price": "3500", "priceCurrency": "GTQ" },
+{ "@type": "Offer", "name": "Flujo de planificación ágil", "price": "3000", "priceCurrency": "GTQ" },
 { "@type": "Offer", "name": "Flujo de investigación de producto", "price": "3000", "priceCurrency": "GTQ" }
 ]
 }
@@ -65,8 +67,8 @@
 ]
 }
 </script>
-<script src="js/data.min.js?v=20" defer></script>
-<script src="js/main.min.js?v=20" defer></script>
+<script src="js/data.min.js?v=22" defer></script>
+<script src="js/main.min.js?v=22" defer></script>
 </head>
 <body>
 <svg class="sprite" aria-hidden="true" focusable="false">
@@ -185,9 +187,13 @@
 <div>
 <p class="kicker kicker-accent" data-i18n="flow.badge">El más completo</p>
 <h3 id="dev-title" class="pipe-h"><span class="pipe-name" data-i18n="flow.name">Flujo QA-Dev-Code</span><span class="pipe-sub" data-i18n="flow.sub">Todo en uno</span></h3>
-<p class="pipe-lead" data-i18n="flow.lead">Desarrollo, QA, pentesting y diseño, coordinados.</p>
+<p class="pipe-lead" data-i18n="flow.lead">Los 7 flujos trabajando juntos.</p>
 </div>
+<div class="flow-buy">
 <div class="flow-price" id="flow-all-price"></div>
+<p class="h-label flow-incl-h" data-i18n="flow.incl">Incluye</p>
+<ul class="ticks flow-includes" id="flow-includes"></ul>
+</div>
 </div>
 <figure class="devflow">
 <svg class="devflow-svg" viewBox="0 0 1000 230" role="img" aria-labelledby="devflow-t">
@@ -222,7 +228,7 @@
 </div>
 </div>
 <h3 class="h-label flows-title" data-i18n="flows.title">O empieza con un solo flujo</h3>
-<div class="grid-flows" id="flows-grid"></div>
+<ul class="card flow-list" id="flows-grid"></ul>
 <div class="card flows-incl" data-reveal>
 <h3 class="h-label" data-i18n="incl.title">Incluido en todos los flujos</h3>
 <ul class="ticks" id="flows-incl"></ul>

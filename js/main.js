@@ -174,24 +174,28 @@
   }
 
   // Flujos con agentes: el todo en uno con su ancla de precio, los flujos sueltos y lo incluido en todos.
+  function usdQ(q) { return { q: "Q" + fmtNum(q), usd: (lang === "en" ? "$" : "US$") + fmtNum(Math.round(q / D.pricing.usdRate / 5) * 5) }; }
   function renderFlows() {
     var F = D.flows; if (!F) return;
-    var all = priceOf("flowAll"), dev = D.pricing.flowDev, qa = D.pricing.flowQa;
+    var all = priceOf("flowAll");
     var pa = $("#flow-all-price"); if (pa && all) pa.innerHTML = priceHtml(t("flow.once"), all);
-    var sum = { q: "Q" + fmtNum(dev + qa), usd: (lang === "en" ? "$" : "US$") + fmtNum(Math.round((dev + qa) / D.pricing.usdRate / 5) * 5) };
-    var an = $("#flow-anchor"); if (an) an.innerHTML = esc(t("flow.anchorA")) + " <s>" + esc(sum.usd) + " · " + esc(sum.q) + "</s>. " + esc(t("flow.anchorB"));
+    var inc1 = $("#flow-includes"); if (inc1) inc1.innerHTML = L(F.includes).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
+    var total = F.items.reduce(function (n, f) { return n + (D.pricing[f.price] || 0); }, 0);
+    var sum = usdQ(total), mo = priceOf("aiMonthly");
+    var an = $("#flow-anchor");
+    if (an) an.innerHTML = esc(t("flow.anchorA")) + " <s>" + esc(sum.usd) + " · " + esc(sum.q) + "</s>. " + esc(t("flow.anchorB")) + (mo ? " " + esc(mo.usd + " " + t("services.month")) + " · " + esc(mo.q) + "." : "");
     var box = $("#flows-grid");
     if (box) {
       box.innerHTML = F.items.map(function (f) {
         var pr = priceOf(f.price);
-        return '<article class="card flow-card" data-reveal>' +
-          '<p class="flow-tag">' + esc(f.tag) + "</p>" +
+        return '<li class="flow-row" data-reveal>' +
+          '<div class="flow-row-main"><p class="flow-tag">' + esc(f.tag) + "</p>" +
           "<h4>" + esc(L(f.name)) + "</h4>" +
-          '<p class="service-desc">' + esc(L(f.desc)) + "</p>" +
-          (pr ? priceHtml(t("flow.once"), pr) : "") +
-          "</article>";
+          '<p class="flow-row-desc">' + esc(L(f.desc)) + "</p></div>" +
+          (pr ? '<p class="flow-row-price"><strong>' + esc(pr.usd) + "</strong><span>" + esc(pr.q) + "</span></p>" : "") +
+          "</li>";
       }).join("");
-      stagger(box);
+      stagger(box, 50);
     }
     var inc = $("#flows-incl"); if (inc) inc.innerHTML = L(F.incl).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
   }
@@ -275,16 +279,17 @@
     }).join("");
   }
 
+  // Experiencia como casos: problema → qué mejoré → cómo. Sin fechas.
   function renderExperience() {
     var box = $("#exp-list");
     box.innerHTML = D.experience.map(function (e, i) {
       var flag = e.parallel ? '<span class="badge">' + esc(t("exp.parallel")) + "</span>"
         : (e.current ? '<span class="badge badge-accent">' + esc(t("exp.current")) + "</span>" : "");
+      var rows = [["exp.problem", e.problem], ["exp.did", e.did], ["exp.how", e.how]].filter(function (r) { return r[1]; });
       return '<article class="card exp' + (e.parallel ? " exp-parallel" : "") + '" id="exp-' + i + '" data-reveal>' +
-        '<div class="exp-head"><div class="exp-title"><h3>' + esc(L(e.company)) + '</h3><p class="exp-role">' + esc(e.role) + "</p></div>" +
-        '<span class="date-pill">' + esc(L(e.period)) + "</span></div>" +
-        '<p class="exp-meta"><span>' + esc(L(e.meta)) + "</span>" + flag + "</p>" +
-        '<ul class="dots">' + L(e.points).map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>" +
+        '<div class="exp-head"><div class="exp-title"><h3>' + esc(L(e.company)) + '</h3><p class="exp-role">' + esc(e.role) + "</p></div>" + flag + "</div>" +
+        '<p class="exp-meta"><span>' + esc(L(e.meta)) + "</span></p>" +
+        '<dl class="exp-case">' + rows.map(function (r) { return "<div><dt>" + esc(t(r[0])) + "</dt><dd>" + esc(L(r[1])) + "</dd></div>"; }).join("") + "</dl>" +
         stackList(e.tags.slice(0, 3)) + "</article>";
     }).join("");
     stagger(box);
