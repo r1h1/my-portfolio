@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#F1F2F1">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" type="image/webp" imagesrcset="assets/img/daniel-400.webp 400w, assets/img/daniel-640.webp 640w, assets/img/daniel-800.webp 800w" imagesizes="(min-width: 1024px) 290px, (min-width: 600px) 560px, calc(100vw - 32px)" fetchpriority="high">
-<link rel="stylesheet" href="css/styles.min.css?v=22">
+<link rel="stylesheet" href="css/styles.min.css?v=23">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Daniel Rivas — Automatización con IA, apps y sistemas para empresas">
 <meta property="og:description" content="Agentes de IA con Claude para el trabajo repetitivo de tu empresa, más apps, páginas web y sistemas a medida. Precio cerrado y avances cada semana.">
@@ -54,21 +54,21 @@
 "name": "Flujos potenciados con IA",
 "itemListElement": [
 { "@type": "Offer", "name": "Departamento de sistemas completo (los 7 flujos, 1 mes de implementación, mantenimiento y capacitación)", "price": "10000", "priceCurrency": "GTQ" },
-{ "@type": "Offer", "name": "Flujo de desarrollo (dev-claude-pipeline)", "price": "4500", "priceCurrency": "GTQ" },
-{ "@type": "Offer", "name": "Flujo de QA (qa-claude-pipeline)", "price": "4000", "priceCurrency": "GTQ" },
-{ "@type": "Offer", "name": "Flujo de pentesting y seguridad", "price": "4000", "priceCurrency": "GTQ" },
-{ "@type": "Offer", "name": "Flujo de producto", "price": "3500", "priceCurrency": "GTQ" },
-{ "@type": "Offer", "name": "Flujo de diseño", "price": "3500", "priceCurrency": "GTQ" },
-{ "@type": "Offer", "name": "Flujo de planificación ágil", "price": "3000", "priceCurrency": "GTQ" },
-{ "@type": "Offer", "name": "Flujo de investigación de producto", "price": "3000", "priceCurrency": "GTQ" }
+{ "@type": "Offer", "name": "Flujo de desarrollo (dev-claude-pipeline)", "price": "2500", "priceCurrency": "GTQ" },
+{ "@type": "Offer", "name": "Flujo de QA (qa-claude-pipeline)", "price": "2500", "priceCurrency": "GTQ" },
+{ "@type": "Offer", "name": "Flujo de pentesting y seguridad", "price": "2500", "priceCurrency": "GTQ" },
+{ "@type": "Offer", "name": "Flujo de producto", "price": "2500", "priceCurrency": "GTQ" },
+{ "@type": "Offer", "name": "Flujo de diseño", "price": "2500", "priceCurrency": "GTQ" },
+{ "@type": "Offer", "name": "Flujo de planificación ágil", "price": "2500", "priceCurrency": "GTQ" },
+{ "@type": "Offer", "name": "Flujo de investigación de producto", "price": "2500", "priceCurrency": "GTQ" }
 ]
 }
 }
 ]
 }
 </script>
-<script src="js/data.min.js?v=22" defer></script>
-<script src="js/main.min.js?v=22" defer></script>
+<script src="js/data.min.js?v=23" defer></script>
+<script src="js/main.min.js?v=23" defer></script>
 </head>
 <body>
 <svg class="sprite" aria-hidden="true" focusable="false">
@@ -229,6 +229,72 @@
 </div>
 <h3 class="h-label flows-title" data-i18n="flows.title">O empieza con un solo flujo</h3>
 <ul class="card flow-list" id="flows-grid"></ul>
+<h3 class="h-label flows-title" id="how-title" data-i18n="how.title">Así trabajan por dentro</h3>
+<ol class="how-grid" aria-labelledby="how-title">
+<li class="how-item">
+<h4 data-i18n="how.dev.name">Desarrollo</h4>
+<dl class="how-steps">
+<div><dt data-i18n="how.in">Entra</dt><dd data-i18n="how.dev.in">Historia o requisito aprobado</dd></div>
+<div><dt data-i18n="how.ag">Agentes</dt><dd data-i18n="how.dev.ag">Planifica, programa, escribe las pruebas y revisa el código</dd></div>
+<div><dt data-i18n="how.out">Sale</dt><dd data-i18n="how.dev.out">Rama con código y pruebas, lista para revisar</dd></div>
+<div><dt data-i18n="how.rep">Se reporta en</dt><dd data-i18n="how.dev.rep">Pull request en Bitbucket o GitHub, enlazado al ticket</dd></div>
+</dl>
+</li>
+<li class="how-item">
+<h4 data-i18n="how.qa.name">QA</h4>
+<dl class="how-steps">
+<div><dt data-i18n="how.in">Entra</dt><dd data-i18n="how.qa.in">Requisito o historia</dd></div>
+<div><dt data-i18n="how.ag">Agentes</dt><dd data-i18n="how.qa.ag">12 agentes: analizan, escriben los casos, ejecutan E2E con Playwright y juntan evidencia</dd></div>
+<div><dt data-i18n="how.out">Sale</dt><dd data-i18n="how.qa.out">Casos, ejecución y evidencia</dd></div>
+<div><dt data-i18n="how.rep">Se reporta en</dt><dd data-i18n="how.qa.rep">Jira o Zephyr, con un bug por hallazgo</dd></div>
+</dl>
+</li>
+<li class="how-item">
+<h4 data-i18n="how.sec.name">Pentesting y seguridad</h4>
+<dl class="how-steps">
+<div><dt data-i18n="how.in">Entra</dt><dd data-i18n="how.sec.in">Código o app en un ambiente controlado</dd></div>
+<div><dt data-i18n="how.ag">Agentes</dt><dd data-i18n="how.sec.ag">Modelan amenazas, revisan el código, atacan web y APIs y validan cada hallazgo</dd></div>
+<div><dt data-i18n="how.out">Sale</dt><dd data-i18n="how.sec.out">Hallazgos validados, con severidad y cómo corregirlos</dd></div>
+<div><dt data-i18n="how.rep">Se reporta en</dt><dd data-i18n="how.sec.rep">Bugs de seguridad en Jira o GitHub</dd></div>
+</dl>
+</li>
+<li class="how-item">
+<h4 data-i18n="how.product.name">Producto</h4>
+<dl class="how-steps">
+<div><dt data-i18n="how.in">Entra</dt><dd data-i18n="how.product.in">Idea o necesidad del negocio</dd></div>
+<div><dt data-i18n="how.ag">Agentes</dt><dd data-i18n="how.product.ag">Redactan requerimientos, épicas, historias, PRD y escenarios Gherkin</dd></div>
+<div><dt data-i18n="how.out">Sale</dt><dd data-i18n="how.product.out">Historias con criterios de aceptación, listas para TDD/BDD</dd></div>
+<div><dt data-i18n="how.rep">Se reporta en</dt><dd data-i18n="how.product.rep">Épicas e historias en Jira</dd></div>
+</dl>
+</li>
+<li class="how-item">
+<h4 data-i18n="how.design.name">Diseño</h4>
+<dl class="how-steps">
+<div><dt data-i18n="how.in">Entra</dt><dd data-i18n="how.design.in">Historias y pantallas actuales</dd></div>
+<div><dt data-i18n="how.ag">Agentes</dt><dd data-i18n="how.design.ag">Revisan UX, sistema de diseño, accesibilidad WCAG y textos</dd></div>
+<div><dt data-i18n="how.out">Sale</dt><dd data-i18n="how.design.out">Componentes, flujos y hallazgos de accesibilidad</dd></div>
+<div><dt data-i18n="how.rep">Se reporta en</dt><dd data-i18n="how.design.rep">Tickets de diseño en Jira</dd></div>
+</dl>
+</li>
+<li class="how-item">
+<h4 data-i18n="how.agile.name">Planificación ágil</h4>
+<dl class="how-steps">
+<div><dt data-i18n="how.in">Entra</dt><dd data-i18n="how.agile.in">Backlog y capacidad del equipo</dd></div>
+<div><dt data-i18n="how.ag">Agentes</dt><dd data-i18n="how.agile.ag">Priorizan, estiman y arman el sprint o el tablero</dd></div>
+<div><dt data-i18n="how.out">Sale</dt><dd data-i18n="how.agile.out">Plan en Scrum, Kanban o cascada y reporte de estado</dd></div>
+<div><dt data-i18n="how.rep">Se reporta en</dt><dd data-i18n="how.agile.rep">Jira, con el resumen para el equipo</dd></div>
+</dl>
+</li>
+<li class="how-item">
+<h4 data-i18n="how.research.name">Investigación de producto</h4>
+<dl class="how-steps">
+<div><dt data-i18n="how.in">Entra</dt><dd data-i18n="how.research.in">Pregunta de negocio o notas de entrevistas</dd></div>
+<div><dt data-i18n="how.ag">Agentes</dt><dd data-i18n="how.research.ag">Preparan entrevistas, sintetizan, comparan competencia y segmentan</dd></div>
+<div><dt data-i18n="how.out">Sale</dt><dd data-i18n="how.research.out">Oportunidades priorizadas</dd></div>
+<div><dt data-i18n="how.rep">Se reporta en</dt><dd data-i18n="how.research.rep">Documento y épicas en Jira</dd></div>
+</dl>
+</li>
+</ol>
 <div class="card flows-incl" data-reveal>
 <h3 class="h-label" data-i18n="incl.title">Incluido en todos los flujos</h3>
 <ul class="ticks" id="flows-incl"></ul>
