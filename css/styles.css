@@ -245,9 +245,9 @@ h3 { font-size: 1.08rem; line-height: 1.3; font-weight: 650; letter-spacing: -0.
 .section-lead { color: var(--muted); max-width: 60ch; }
 .pkg .ticks { margin-bottom: 4px; }
 .price { display: flex; align-items: baseline; flex-wrap: wrap; margin: 0 0 16px; padding: 12px 14px; border-radius: var(--r-md); background: var(--lime-soft); }
-.price-from { font-size: .8rem; font-weight: 650; text-transform: uppercase; letter-spacing: .06em; color: var(--lime-ink); margin-right: 8px; }
+.price-from { flex-basis: 100%; margin-bottom: 2px; font-size: .8rem; font-weight: 650; text-transform: uppercase; letter-spacing: .06em; color: var(--lime-ink); margin-right: 8px; }
 .price strong { font-size: 1.55rem; line-height: 1.1; letter-spacing: -0.02em; margin-right: 8px; }
-.price-usd { font-size: .88rem; color: var(--muted); }
+.price-q { flex-basis: 100%; margin-top: 2px; font-size: .88rem; color: var(--muted); }
 .pkg-time { display: flex; align-items: center; margin-top: 14px; font-size: .86rem; color: var(--muted); }
 .pkg-time .ic { width: 16px; height: 16px; margin-right: 6px; }
 .pkg-cta { margin-top: auto; align-self: flex-start; }
@@ -263,7 +263,7 @@ h3 { font-size: 1.08rem; line-height: 1.3; font-weight: 650; letter-spacing: -0.
 .feat-prices { display: grid; grid-gap: 10px; margin-bottom: 4px; }
 .pkg-featured .price { margin: 0; background: var(--ink-2); border: 1px solid var(--line-dark); }
 .pkg-featured .price-from { color: var(--lime); }
-.pkg-featured .price-usd, .pkg-featured .pkg-time { color: var(--muted-dark); }
+.pkg-featured .price-q, .pkg-featured .pkg-time { color: var(--muted-dark); }
 .pkg-featured .pkg-cta { margin-top: 18px; }
 .pkg-featured .pkg-cta:hover { background: var(--white); border-color: var(--white); color: var(--ink); }
 .pkg-feat-list { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line-dark); }
@@ -478,7 +478,7 @@ a.contact-chip:hover { border-color: var(--lime); background: var(--ink-2); }
   .flow { grid-template-columns: repeat(4, 1fr); }
   .contact-chips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pipe { padding: 34px 30px; }
-  .feat-prices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .feat-prices { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .contact-card { padding: 40px 34px; }
 }
 
@@ -642,3 +642,9 @@ a.contact-chip:hover { border-color: var(--lime); background: var(--ink-2); }
   .dev-ticks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-gap: 18px; }
   .dev-ticks li + li { margin-top: 0; }
 }
+
+/* Condiciones (las mismas que en la página de MiniByte Studios) */
+.terms-title { margin: 32px 0 12px; }
+.terms { list-style: none; margin: 0; padding: 0; display: -webkit-box; display: flex; flex-wrap: wrap; }
+.terms li { position: relative; margin: 0 10px 10px 0; padding: 9px 14px 9px 32px; border-radius: 999px; border: 1px solid var(--line); background: var(--white); font-size: .92rem; font-weight: 600; }
+.terms li:before { content: ""; position: absolute; left: 14px; top: 50%; width: 9px; height: 5px; margin-top: -4px; border-left: 2px solid var(--lime-ink); border-bottom: 2px solid var(--lime-ink); -webkit-transform: rotate(-45deg); transform: rotate(-45deg); }

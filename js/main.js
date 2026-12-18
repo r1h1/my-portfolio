@@ -105,7 +105,12 @@
   function fmtNum(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
   function priceOf(key) {
     var q = D.pricing[key]; if (!q) return null;
-    return { q: "Q" + fmtNum(q), usd: "US$" + fmtNum(Math.round(q / D.pricing.usdRate / 5) * 5) };
+    return { q: "Q" + fmtNum(q), usd: (lang === "en" ? "$" : "US$") + fmtNum(Math.round(q / D.pricing.usdRate / 5) * 5) };
+  }
+  // Dólares arriba (grande) y quetzales abajo (pequeño), igual que en la página de MiniByte Studios.
+  function priceHtml(label, pr, unit, cls) {
+    unit = unit || "";
+    return '<p class="price' + (cls ? " " + cls : "") + '"><span class="price-from">' + esc(label) + '</span><strong>' + esc(pr.usd + unit) + '</strong><span class="price-q">' + esc(pr.q + unit) + "</span></p>";
   }
   function waPkg(title) {
     return "https://wa.me/" + C.whatsapp + "?text=" + encodeURIComponent(t("wa.pkg") + title + t("wa.pkgEnd"));
@@ -116,15 +121,16 @@
     box.innerHTML = D.services.map(function (s) {
       var pr = priceOf(s.price), title = L(s.title);
       if (s.featured) {
-        var mo = priceOf(s.monthly);
+        var mo = priceOf(s.monthly), ar = priceOf(s.area);
         return '<article class="card service pkg pkg-featured" id="pkg-' + esc(s.id) + '" data-reveal>' +
           '<div class="pkg-feat-main">' +
             '<p class="kicker kicker-accent">' + esc(t("services.featured")) + "</p>" +
             "<h3>" + esc(title) + "</h3>" +
             '<p class="service-desc">' + esc(L(s.desc)) + "</p>" +
             '<div class="feat-prices">' +
-              (pr ? '<p class="price"><span class="price-from">' + esc(t("services.pilot")) + '</span><strong>' + esc(pr.q) + '</strong><span class="price-usd">' + esc(pr.usd) + "</span></p>" : "") +
-              (mo ? '<p class="price price-mo"><span class="price-from">' + esc(t("services.monthly")) + '</span><strong>' + esc(mo.q) + '</strong><span class="price-usd">' + esc(mo.usd) + " " + esc(t("services.month")) + "</span></p>" : "") +
+              (pr ? priceHtml(t("services.pilot"), pr) : "") +
+              (ar ? priceHtml(t("services.area"), ar) : "") +
+              (mo ? priceHtml(t("services.monthly"), mo, " " + t("services.month"), "price-mo") : "") +
             "</div>" +
             (s.time ? '<p class="pkg-time">' + icon("clock") + "<span>" + esc(L(s.time)) + "</span></p>" : "") +
             '<p class="pkg-diag">' + esc(t("services.diag")) + "</p>" +
@@ -140,7 +146,7 @@
         '<span class="service-ic">' + icon(s.icon) + "</span>" +
         "<h3>" + esc(title) + "</h3>" +
         '<p class="service-desc">' + esc(L(s.desc)) + "</p>" +
-        (pr ? '<p class="price"><span class="price-from">' + esc(t("services.from")) + '</span><strong>' + esc(pr.q) + '</strong><span class="price-usd">' + esc(pr.usd) + "</span></p>" : "") +
+        (pr ? priceHtml(t("services.from"), pr) : "") +
         '<ul class="ticks">' + L(s.items).map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>" +
         (s.time ? '<p class="pkg-time">' + icon("clock") + "<span>" + esc(t("services.time")) + ": " + esc(L(s.time)) + "</span></p>" : "") +
         ext(waPkg(title), icon("whatsapp") + "<span>" + esc(t("services.cta")) + "</span>", "btn btn-primary btn-sm pkg-cta") +
@@ -157,6 +163,8 @@
         (p.out ? '<p class="step-out">' + esc(L(p.out)) + "</p>" : "") + "</li>";
     }).join("");
     stagger(box);
+    var terms = $("#process-terms");
+    if (terms && D.terms) terms.innerHTML = L(D.terms).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
   }
 
   function renderFaq() {

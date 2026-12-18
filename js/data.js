@@ -23,8 +23,10 @@ window.DR = {
       "services.from": "Desde",
       "services.time": "Entrega",
       "services.month": "/ mes",
-      "services.monthly": "Mensualidad desde",
-      "services.pilot": "Piloto desde",
+      "services.monthly": "Mantenimiento mensual (opcional)",
+      "services.area": "Implementación por área",
+      "process.terms": "Condiciones",
+      "services.pilot": "Piloto de IA",
       "wa.pkg": "Hola Daniel, vi tu portafolio y me interesa: ",
       "wa.pkgEnd": ". ¿Me das más información?",
       "projects.privateOwn": "Código privado",
@@ -164,8 +166,10 @@ window.DR = {
       "services.from": "From",
       "services.time": "Delivery",
       "services.month": "/ month",
-      "services.monthly": "Monthly from",
-      "services.pilot": "Pilot from",
+      "services.monthly": "Monthly maintenance (optional)",
+      "services.area": "Department rollout",
+      "process.terms": "Terms",
+      "services.pilot": "AI pilot",
       "wa.pkg": "Hi Daniel, I saw your portfolio and I'm interested in: ",
       "wa.pkgEnd": ". Can you tell me more?",
       "projects.privateOwn": "Private code",
@@ -301,24 +305,25 @@ window.DR = {
    * Para cambiar un precio, cambia solo el número.  */
   pricing: {
     usdRate: 7.7,
-    aiPilot: 7500,
+    aiPilot: 7000,
+    aiArea: 12000,
     aiMonthly: 1500,
-    web: 3000,
-    automation: 2000,
-    system: 7500,
-    app: 15000,
-    business: 1000,
-    qa: 5000
+    web: 3900,
+    automation: 2500,
+    system: 8900,
+    app: 18000,
+    business: 1200,
+    qa: 6500
   },
 
   /* ---------- Paquetes de servicios ---------- */
   services: [
     {
-      id: "ai", icon: "nodes", price: "aiPilot", monthly: "aiMonthly", featured: true,
+      id: "ai", icon: "nodes", price: "aiPilot", area: "aiArea", monthly: "aiMonthly", featured: true,
       title: { es: "Automatizaciones y agentes de IA para empresas", en: "AI automations and agents for companies" },
       desc: {
-        es: "Responder lo de siempre en WhatsApp, pasar datos de facturas a una hoja, armar el reporte del lunes: pongo agentes con Claude a hacer ese trabajo, con una persona de tu equipo aprobando lo importante. Empezamos con un piloto sobre un proceso real y, si te sirve, queda corriendo con una mensualidad.",
-        en: "Answering the same WhatsApp questions, copying invoice data into a sheet, putting together Monday's report: I set up Claude-based agents to do that work, with someone on your team approving what matters. We start with a pilot on a real process and, if it works for you, it keeps running for a monthly fee."
+        es: "Responder lo de siempre en WhatsApp, pasar datos de facturas a una hoja, armar el reporte del lunes: pongo agentes con Claude a hacer ese trabajo, con una persona de tu equipo aprobando lo importante. Empezamos con un piloto sobre un proceso real y, si te sirve, lo extendemos a toda el área; el mantenimiento mensual es opcional.",
+        en: "Answering the same WhatsApp questions, copying invoice data into a sheet, putting together Monday's report: I set up Claude-based agents to do that work, with someone on your team approving what matters. We start with a pilot on a real process and, if it works for you, we roll it out to the whole department; monthly maintenance is optional."
       },
       items: {
         es: ["Atiende WhatsApp y correo: responde lo común y te pasa lo importante", "Lee facturas, contratos y formularios, los clasifica y saca los datos", "Reportes y resúmenes que llegan solos cada día o cada semana", "QA con agentes, con el mismo método de mi pipeline de 12", "Se conecta con lo que ya usas: hojas, CRM, ERP, bases de datos o APIs", "Una persona aprueba lo que importa antes de que salga", "Cada agente ve solo los datos que necesita"],
@@ -356,14 +361,14 @@ window.DR = {
     },
     {
       id: "business", icon: "bulb", price: "business",
-      title: { es: "Modelo de negocio y precios", en: "Business model and pricing" },
+      title: { es: "Estrategia y modelo de negocio", en: "Strategy and business model" },
       desc: { es: "Cómo cobrar por tu app o servicio antes de construirlo.", en: "How to charge for your app or service before you build it." },
       items: { es: ["Pago único, suscripción o anuncios: qué conviene", "Planes y precios con números reales", "Qué construir primero y qué después", "Sesión de 1 hora y documento con el plan"], en: ["One-time, subscription, or ads: what fits", "Plans and prices with real numbers", "What to build first and what can wait", "1-hour session and a written plan"] },
       time: { es: "1 semana", en: "1 week" }
     },
     {
       id: "qa", icon: "check", price: "qa",
-      title: { es: "Calidad y agentes de IA para equipos", en: "Quality and AI agents for teams" },
+      title: { es: "QA y seguridad con agentes", en: "QA and security with AI agents" },
       desc: { es: "Para empresas que quieren menos errores y entregar más rápido.", en: "For companies that want fewer bugs and faster delivery." },
       items: { es: ["Pruebas automáticas con Playwright y Cypress", "Agentes de IA con revisión humana", "Piloto sobre un flujo real de tu equipo"], en: ["Automated tests with Playwright and Cypress", "AI agents with human review", "Pilot on a real flow of your team"] },
       time: { es: "2 a 3 semanas el piloto", en: "2 to 3 weeks for the pilot" }
@@ -378,12 +383,18 @@ window.DR = {
     { title: { es: "Entrega y soporte", en: "Delivery and support" }, desc: { es: "Lo publico, te explico cómo usarlo y queda soporte por 30 días.", en: "I publish it, show you how to use it, and you get 30 days of support." }, out: { es: "Recibes: código, accesos y 30 días de soporte", en: "You get: code, access, and 30 days of support" } }
   ],
 
+  /* Condiciones: las mismas en la página de MiniByte Studios */
+  terms: {
+    es: ["Precio cerrado antes de empezar", "Entregables cada semana", "70 % al empezar y 30 % al entregar", "El código y las cuentas quedan a tu nombre", "30 días de soporte después de lanzar"],
+    en: ["Fixed price before we start", "Weekly deliverables", "70% to start, 30% on delivery", "The code and accounts are in your name", "30 days of support after launch"]
+  },
+
   /* ---------- Preguntas frecuentes ---------- */
   faq: [
     { q: { es: "¿Qué es Claude y por qué lo uso?", en: "What is Claude and why do I use it?" }, a: { es: "Claude es el modelo de IA de la empresa Anthropic. Lo uso a diario en mi trabajo porque sigue instrucciones largas con precisión, escribe y revisa código, y lee documentos completos. Si tu empresa ya usa otro proveedor de IA, también me adapto.", en: "Claude is the AI model from Anthropic. I use it every day at work because it follows long instructions precisely, writes and reviews code, and reads full documents. If your company already uses another AI provider, I can work with that too." } },
     { q: { es: "¿Mis datos quedan seguros si uso IA?", en: "Is my data safe if I use AI?" }, a: { es: "Uso la API comercial de Claude, que por defecto no usa lo que le envías para entrenar sus modelos. Cada agente solo ve los datos que necesita, las claves quedan en tus cuentas y lo delicado lo aprueba una persona antes de salir.", en: "I use Claude's commercial API, which by default doesn't use what you send to train its models. Each agent only sees the data it needs, keys stay in your accounts, and anything sensitive is approved by a person before it goes out." } },
-    { q: { es: "¿Por qué un piloto y una mensualidad?", en: "Why a pilot and a monthly fee?" }, a: { es: "El piloto prueba la automatización sobre un proceso real tuyo en 2 a 3 semanas, con resultados medibles. Si te sirve, la mensualidad cubre el uso de la IA según tu volumen, ajustes, monitoreo y soporte. Si no te sirve, no sigues pagando.", en: "The pilot tests the automation on one of your real processes in 2 to 3 weeks, with measurable results. If it works for you, the monthly fee covers AI usage for your volume, tuning, monitoring, and support. If it doesn't, you stop paying." } },
-    { q: { es: "¿Cómo se paga?", en: "How do payments work?" }, a: { es: "50 % para empezar y 50 % al entregar, por transferencia o depósito, en quetzales o dólares. En proyectos largos se paga por etapas.", en: "50% to start and 50% on delivery, by bank transfer, in quetzales or US dollars. Longer projects are paid in stages." } },
+    { q: { es: "¿Por qué un piloto y un mantenimiento opcional?", en: "Why a pilot and optional maintenance?" }, a: { es: "El piloto prueba la automatización sobre un proceso real tuyo en 2 a 3 semanas, con resultados medibles. Si te sirve, puedes contratar el mantenimiento mensual (ajustes, monitoreo y soporte) o mantenerlo con tu propio equipo: te lo entrego documentado. El consumo de la IA se paga aparte según el uso, con un estimado mensual antes de empezar.", en: "The pilot tests the automation on one of your real processes in 2 to 3 weeks, with measurable results. If it works for you, you can add monthly maintenance (tuning, monitoring, and support) or have your own team run it: I hand it over fully documented. AI usage is billed separately based on volume, with a monthly estimate before we start." } },
+    { q: { es: "¿Cómo se paga?", en: "How do payments work?" }, a: { es: "70 % para empezar y 30 % al entregar, por transferencia o depósito, en dólares o quetzales. Cada semana recibes un avance funcionando.", en: "70% to start and 30% on delivery, by bank transfer, in US dollars or quetzales. You get a working update every week." } },
     { q: { es: "¿Cuánto tarda?", en: "How long does it take?" }, a: { es: "Cada paquete dice su tiempo. Al aceptar la propuesta te doy una fecha de entrega y avances cada semana.", en: "Each package lists its timeline. When you accept the proposal you get a delivery date and weekly updates." } },
     { q: { es: "¿Qué pasa después de la entrega?", en: "What happens after delivery?" }, a: { es: "Tienes 30 días de soporte para arreglos. Después puedes contratar mantenimiento mensual para cambios, copias de seguridad y actualizaciones.", en: "You get 30 days of support for fixes. After that you can hire monthly maintenance for changes, backups, and updates." } },
     { q: { es: "¿El código es mío?", en: "Do I own the code?" }, a: { es: "Sí. Al terminar de pagar te entrego el código, los accesos y las cuentas a tu nombre.", en: "Yes. Once paid in full you get the code, the access, and the accounts in your name." } },
