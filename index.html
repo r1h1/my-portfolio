@@ -6,12 +6,12 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Daniel Rivas — Automatización con IA, apps y sistemas para empresas</title>
-<meta name="description" content="Automatizo el trabajo repetitivo de tu empresa con agentes de IA (Claude) y construyo apps, páginas web y sistemas a medida. Precio cerrado. Guatemala · Remoto.">
+<meta name="description" content="Agentes de IA con Claude para equipos de desarrollo, QA, ventas y producto, más apps, webs y sistemas a la medida. Precio cerrado. Guatemala · Remoto.">
 <meta name="author" content="Daniel Rivas">
 <meta name="theme-color" content="#F1F2F1">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" type="image/webp" imagesrcset="assets/img/daniel-400.webp 400w, assets/img/daniel-640.webp 640w, assets/img/daniel-800.webp 800w" imagesizes="(min-width: 1024px) 290px, (min-width: 600px) 560px, calc(100vw - 32px)" fetchpriority="high">
-<link rel="stylesheet" href="css/styles.min.css?v=17">
+<link rel="stylesheet" href="css/styles.min.css?v=20">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Daniel Rivas — Automatización con IA, apps y sistemas para empresas">
 <meta property="og:description" content="Agentes de IA con Claude para el trabajo repetitivo de tu empresa, más apps, páginas web y sistemas a medida. Precio cerrado y avances cada semana.">
@@ -48,13 +48,25 @@
 "areaServed": ["GT", "Latinoamérica"],
 "address": { "@type": "PostalAddress", "addressCountry": "GT" },
 "telephone": "+50256390947",
-"priceRange": "Q1,000 – Q15,000+"
+"priceRange": "Q1,200 – Q18,000+",
+"hasOfferCatalog": {
+"@type": "OfferCatalog",
+"name": "Flujos con agentes",
+"itemListElement": [
+{ "@type": "Offer", "name": "Flujo QA-Dev-Code (todo en uno)", "price": "8000", "priceCurrency": "GTQ" },
+{ "@type": "Offer", "name": "Flujo de desarrollo (dev-claude-pipeline)", "price": "4500", "priceCurrency": "GTQ" },
+{ "@type": "Offer", "name": "Flujo de QA (qa-claude-pipeline)", "price": "4000", "priceCurrency": "GTQ" },
+{ "@type": "Offer", "name": "Flujo de producto", "price": "3500", "priceCurrency": "GTQ" },
+{ "@type": "Offer", "name": "Flujo de diseño", "price": "3500", "priceCurrency": "GTQ" },
+{ "@type": "Offer", "name": "Flujo de investigación de producto", "price": "3000", "priceCurrency": "GTQ" }
+]
+}
 }
 ]
 }
 </script>
-<script src="js/data.min.js?v=17" defer></script>
-<script src="js/main.min.js?v=17" defer></script>
+<script src="js/data.min.js?v=20" defer></script>
+<script src="js/main.min.js?v=20" defer></script>
 </head>
 <body>
 <svg class="sprite" aria-hidden="true" focusable="false">
@@ -96,6 +108,7 @@
 <nav id="nav" class="nav" data-i18n-attr="aria-label:nav.label" aria-label="Navegación principal">
 <ul>
 <li><a href="#projects" data-i18n="nav.projects">Casos</a></li>
+<li><a href="#pipeline" data-i18n="nav.flows">Flujos</a></li>
 <li><a href="#services" data-i18n="nav.services">Servicios</a></li>
 <li><a href="#process" data-i18n="nav.process">Proceso</a></li>
 <li><a href="#about" data-i18n="nav.about">Sobre mí</a></li>
@@ -131,7 +144,6 @@
 <p class="hero-hi" data-i18n="hero.hi">Hola, soy Daniel Rivas</p>
 <h1 data-i18n="hero.title">Automatizo el trabajo que le quita horas a tu equipo y construyo el software que lo sostiene.</h1>
 <p class="lead" data-i18n="hero.lead">Llevo más de 6 años en salud, fintech y banca.</p>
-<p class="lead-sub" data-i18n="hero.sub">Precio cerrado antes de empezar.</p>
 <div class="actions">
 <a class="btn btn-primary" id="hero-wa" href="https://wa.me/50256390947" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg><span data-i18n="hero.cta1">Cotizar por WhatsApp</span></a>
 <a class="btn btn-ghost" href="#projects"><span data-i18n="hero.cta2">Ver casos reales</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -161,66 +173,21 @@
 </div>
 </div>
 </section>
-<section id="services" class="section" aria-labelledby="services-title">
-<div class="container">
-<div class="section-head" data-reveal>
-<p class="kicker" data-i18n="services.kicker">Servicios</p>
-<h2 id="services-title" data-i18n="services.title">Qué puedo hacer por tu negocio</h2>
-<p class="section-lead" data-i18n="services.lead">Precios de referencia. Después de conversar te confirmo un precio cerrado, sin cobros sorpresa.</p>
-</div>
-<div class="grid-services" id="services-grid"></div>
-</div>
-</section>
 <section id="pipeline" class="section" aria-labelledby="sol-title">
 <div class="container">
 <div class="section-head" data-reveal>
-<p class="kicker" data-i18n="sol.kicker">Soluciones destacadas</p>
-<h2 id="sol-title" data-i18n="sol.title">Dos flujos de agentes que uso en proyectos reales</h2>
-</div>
-<div class="pipe" data-reveal>
-<div class="pipe-top">
-<div>
-<p class="kicker kicker-accent" data-i18n="pipe.kicker">Solución destacada</p>
-<h3 id="pipe-title" class="pipe-h"><span class="pipe-name" data-i18n="pipe.title">qa-claude-pipeline</span><span class="pipe-sub" data-i18n="pipe.sub">Mi pipeline de QA con agentes de IA</span></h3>
-<p class="pipe-lead" data-i18n="pipe.lead">Un equipo de agentes especializados sobre Claude Code.</p>
-</div>
-<ul class="pipe-stats">
-<li><strong>12</strong><span data-i18n="pipe.stat1">agentes</span></li>
-<li><strong>5</strong><span data-i18n="pipe.stat2">Skills</span></li>
-<li><strong>v6.2</strong><span data-i18n="pipe.stat3">versión actual</span></li>
-</ul>
-</div>
-<div class="flow-wrap">
-<div class="flow-track" aria-hidden="true"><span class="flow-fill" id="flow-fill"></span></div>
-<ol class="flow" id="pipe-flow"></ol>
-<div class="flow-human"><span class="human-ic" aria-hidden="true"><svg class="ic"><use href="#i-users"/></svg></span><span data-i18n="pipe.human">Decisión humana</span></div>
-</div>
-<div class="pipe-cols">
-<div class="pipe-box">
-<h3 class="h-label" data-i18n="pipe.diff">Por qué funciona</h3>
-<ul class="ticks" id="pipe-diff"></ul>
-</div>
-<div class="pipe-box">
-<h3 class="h-label" data-i18n="pipe.for">Para quién</h3>
-<ul class="ticks" id="pipe-for"></ul>
-</div>
-<div class="pipe-box">
-<h3 class="h-label" data-i18n="pipe.how">Cómo lo implemento</h3>
-<ol class="steps" id="pipe-steps"></ol>
-</div>
-</div>
-<div class="pipe-foot">
-<p class="pipe-note" data-i18n="pipe.note">Diseño propio, adaptado a tu proceso.</p>
-<a class="btn btn-primary" id="pipe-cta" href="#contact" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg><span data-i18n="pipe.cta">Quiero automatizar mi QA</span></a>
-</div>
+<p class="kicker" data-i18n="sol.kicker">Flujos con agentes</p>
+<h2 id="sol-title" data-i18n="sol.title">Tu equipo de sistemas, con agentes y una revisión senior</h2>
+<p class="section-lead" data-i18n="sol.lead">Pago único por flujo.</p>
 </div>
 <div class="pipe pipe-dev" data-reveal aria-labelledby="dev-title">
 <div class="pipe-top">
 <div>
-<p class="kicker kicker-accent" data-i18n="dev.kicker">Solución destacada</p>
-<h3 id="dev-title" class="pipe-h"><span class="pipe-name" data-i18n="dev.title">dev-claude-pipeline</span><span class="pipe-sub" data-i18n="dev.sub">Desarrollo con agentes de IA</span></h3>
-<p class="pipe-lead" data-i18n="dev.lead">Un flujo de agentes sobre Claude Code.</p>
+<p class="kicker kicker-accent" data-i18n="flow.badge">El más completo</p>
+<h3 id="dev-title" class="pipe-h"><span class="pipe-name" data-i18n="flow.name">Flujo QA-Dev-Code</span><span class="pipe-sub" data-i18n="flow.sub">Todo en uno</span></h3>
+<p class="pipe-lead" data-i18n="flow.lead">Desarrollo, QA, pentesting y diseño, coordinados.</p>
 </div>
+<div class="flow-price" id="flow-all-price"></div>
 </div>
 <figure class="devflow">
 <svg class="devflow-svg" viewBox="0 0 1000 230" role="img" aria-labelledby="devflow-t">
@@ -249,15 +216,30 @@
 </ol>
 <figcaption class="devflow-cap" data-i18n="dev.par">En paralelo, sobre el mismo cambio</figcaption>
 </figure>
-<ul class="ticks dev-ticks">
-<li data-i18n="dev.b1">El código se prueba y se ataca antes de llegar a ti.</li>
-<li data-i18n="dev.b2">La interfaz se revisa contra buenas prácticas.</li>
-<li data-i18n="dev.b3">Cada entrega sale con evidencia.</li>
-</ul>
 <div class="pipe-foot">
-<p class="pipe-note" data-i18n="pipe.note">Diseño propio, adaptado a tu proceso.</p>
-<a class="btn btn-primary" id="dev-cta" href="#contact" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg><span data-i18n="dev.cta">Quiero desarrollar así</span></a>
+<p class="pipe-note" id="flow-anchor"></p>
+<a class="btn btn-primary" id="dev-cta" href="#contact" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg><span data-i18n="flow.cta">Quiero el flujo completo</span></a>
 </div>
+</div>
+<h3 class="h-label flows-title" data-i18n="flows.title">O empieza con un solo flujo</h3>
+<div class="grid-flows" id="flows-grid"></div>
+<div class="card flows-incl" data-reveal>
+<h3 class="h-label" data-i18n="incl.title">Incluido en todos los flujos</h3>
+<ul class="ticks" id="flows-incl"></ul>
+<p class="tiny" data-i18n="incl.note">El consumo de IA va aparte.</p>
+</div>
+</div>
+</section>
+<section id="services" class="section" aria-labelledby="services-title">
+<div class="container">
+<div class="section-head" data-reveal>
+<p class="kicker" data-i18n="services.kicker">Servicios</p>
+<h2 id="services-title" data-i18n="services.title">Qué puedo hacer por tu negocio</h2>
+<p class="section-lead" data-i18n="services.lead">Precios de referencia. Después de conversar te confirmo un precio cerrado, sin cobros sorpresa.</p>
+</div>
+<div class="grid-services" id="services-grid"></div>
+<div class="services-foot" data-reveal>
+<a class="btn btn-primary" id="services-wa" href="https://wa.me/50256390947" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg><span data-i18n="services.cta">Cotizar por WhatsApp</span></a>
 </div>
 </div>
 </section>

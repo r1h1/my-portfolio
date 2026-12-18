@@ -76,8 +76,8 @@
     $$("[data-lang]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang)); });
     $("#wa-main").href = safeUrl(waLink());
     $("#mail-main").href = safeUrl(mailLink());
-    $("#pipe-cta").href = safeUrl(waLink("qa-claude-pipeline"));
-    var dc = $("#dev-cta"); if (dc) dc.href = safeUrl(waLink("dev-claude-pipeline"));
+    var dc = $("#dev-cta"); if (dc) dc.href = safeUrl(waPkg(t("flow.name")));
+    var sw = $("#services-wa"); if (sw) sw.href = safeUrl(waLink());
     var hw = $("#hero-wa"); if (hw) hw.href = safeUrl(waLink());
   }
 
@@ -134,7 +134,7 @@
             "</div>" +
             (s.time ? '<p class="pkg-time">' + icon("clock") + "<span>" + esc(L(s.time)) + "</span></p>" : "") +
             '<p class="pkg-diag">' + esc(t("services.diag")) + "</p>" +
-            '<a class="pkg-sol" href="#pipeline">' + icon("nodes") + "<span>" + esc(t("sol.link")) + ": qa-claude-pipeline · dev-claude-pipeline</span></a>" +
+            '<a class="pkg-sol" href="#pipeline">' + icon("nodes") + "<span>" + esc(t("sol.link")) + "</span></a>" +
             ext(waPkg(title), icon("whatsapp") + "<span>" + esc(t("services.cta")) + "</span>", "btn btn-primary pkg-cta") +
           "</div>" +
           '<div class="pkg-feat-list"><h4 class="h-label">' + esc(t("services.cases")) + "</h4>" +
@@ -147,9 +147,7 @@
         "<h3>" + esc(title) + "</h3>" +
         '<p class="service-desc">' + esc(L(s.desc)) + "</p>" +
         (pr ? priceHtml(t("services.from"), pr) : "") +
-        '<ul class="ticks">' + L(s.items).map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>" +
         (s.time ? '<p class="pkg-time">' + icon("clock") + "<span>" + esc(t("services.time")) + ": " + esc(L(s.time)) + "</span></p>" : "") +
-        ext(waPkg(title), icon("whatsapp") + "<span>" + esc(t("services.cta")) + "</span>", "btn btn-primary btn-sm pkg-cta") +
         "</article>";
     }).join("");
     stagger(box);
@@ -159,7 +157,7 @@
     var box = $("#process-list"); if (!box) return;
     box.innerHTML = D.process.map(function (p, i) {
       return '<li class="card step" data-reveal><span class="step-n">' + pad2(i + 1) + "</span>" +
-        "<h3>" + esc(L(p.title)) + "</h3><p>" + esc(L(p.desc)) + "</p>" +
+        "<h3>" + esc(L(p.title)) + "</h3>" +
         (p.out ? '<p class="step-out">' + esc(L(p.out)) + "</p>" : "") + "</li>";
     }).join("");
     stagger(box);
@@ -175,45 +173,27 @@
     }).join("");
   }
 
-  var flowTimer = null, flowIdx = -1, flowVisible = false;
-  function renderPipeline() {
-    var P = D.pipeline;
-    $("#pipe-flow").innerHTML = P.phases.map(function (p, i) {
-      return '<li class="flow-step"><span class="flow-n">' + pad2(i + 1) + '</span><span class="flow-t">' + esc(L(p)) + "</span></li>";
-    }).join("");
-    $("#pipe-diff").innerHTML = L(P.diff).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
-    $("#pipe-for").innerHTML = L(P.for).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
-    $("#pipe-steps").innerHTML = L(P.steps).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
-    paintFlow();
-  }
-  function paintFlow() {
-    var steps = $$("#pipe-flow .flow-step"), n = steps.length;
-    var idx = reduceMotion ? n : flowIdx;
-    steps.forEach(function (el, i) {
-      el.classList.toggle("is-done", i < idx);
-      el.classList.toggle("is-active", i === idx);
-    });
-    $(".flow-human").classList.toggle("is-active", idx >= n);
-    var pct = n ? Math.max(0, Math.min(idx, n)) / n * 100 : 0;
-    $("#flow-fill").style.transform = "scaleX(" + (pct / 100) + ")";
-    $("#flow-fill").style.webkitTransform = "scaleX(" + (pct / 100) + ")";
-  }
-  function tickFlow() {
-    var n = D.pipeline.phases.length;
-    flowIdx = flowIdx >= n + 2 ? -1 : flowIdx + 1;   // pausa breve al final antes de reiniciar
-    paintFlow();
-  }
-  function initFlow() {
-    if (reduceMotion) { paintFlow(); return; }
-    function start() { if (!flowTimer) flowTimer = setInterval(tickFlow, 1400); }
-    function stop() { clearInterval(flowTimer); flowTimer = null; }
-    if (hasIO) {
-      new IntersectionObserver(function (en) {
-        flowVisible = en[0].isIntersecting;
-        if (flowVisible && !document.hidden) start(); else stop();
-      }, { threshold: 0.25 }).observe($(".pipe"));
-    } else { start(); }
-    document.addEventListener("visibilitychange", function () { if (document.hidden) stop(); else if (flowVisible) start(); });
+  // Flujos con agentes: el todo en uno con su ancla de precio, los flujos sueltos y lo incluido en todos.
+  function renderFlows() {
+    var F = D.flows; if (!F) return;
+    var all = priceOf("flowAll"), dev = D.pricing.flowDev, qa = D.pricing.flowQa;
+    var pa = $("#flow-all-price"); if (pa && all) pa.innerHTML = priceHtml(t("flow.once"), all);
+    var sum = { q: "Q" + fmtNum(dev + qa), usd: (lang === "en" ? "$" : "US$") + fmtNum(Math.round((dev + qa) / D.pricing.usdRate / 5) * 5) };
+    var an = $("#flow-anchor"); if (an) an.innerHTML = esc(t("flow.anchorA")) + " <s>" + esc(sum.usd) + " · " + esc(sum.q) + "</s>. " + esc(t("flow.anchorB"));
+    var box = $("#flows-grid");
+    if (box) {
+      box.innerHTML = F.items.map(function (f) {
+        var pr = priceOf(f.price);
+        return '<article class="card flow-card" data-reveal>' +
+          '<p class="flow-tag">' + esc(f.tag) + "</p>" +
+          "<h4>" + esc(L(f.name)) + "</h4>" +
+          '<p class="service-desc">' + esc(L(f.desc)) + "</p>" +
+          (pr ? priceHtml(t("flow.once"), pr) : "") +
+          "</article>";
+      }).join("");
+      stagger(box);
+    }
+    var inc = $("#flows-incl"); if (inc) inc.innerHTML = L(F.incl).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
   }
 
   // <picture> con WebP (Chrome, Brave, Opera, Firefox, Safari 14+) y JPEG de respaldo; el navegador
@@ -261,7 +241,7 @@
             }).join("") + "</ul>" +
             '<p class="case-desc">' + esc(L(feat.desc)) + "</p>" +
             '<ul class="ticks">' + L(feat.highlights).map(function (h) { return "<li>" + esc(h) + "</li>"; }).join("") + "</ul>" +
-            stackList(feat.stack) +
+            stackList(feat.stack.slice(0, 4)) +
             '<div class="case-foot">' + (feat.live ? ext(feat.live, "<span>" + esc(t("projects.live")) + "</span>" + icon("external"), "btn btn-primary") : "") +
             ext(feat.repo, icon("github") + "<span>" + esc(t("projects.repo")) + "</span>", feat.live ? "btn btn-ghost" : "btn btn-primary") +
             '<span class="tiny">' + esc(t("projects.statsNote")) + "</span></div>" +
@@ -284,7 +264,7 @@
           '<div class="project-head"><h3>' + esc(name) + '</h3><span class="date-pill">' + esc(p.period) + "</span></div>" +
           '<p class="project-kind">' + esc(L(p.kind)) + "</p>" +
           "<p>" + esc(L(p.desc)) + "</p>" + hl +
-          stackList(p.stack) +
+          stackList(p.stack.slice(0, 3)) +
           '<div class="project-foot">' + foot + "</div>" +
         "</div></article>";
     }).join("");
@@ -305,7 +285,7 @@
         '<span class="date-pill">' + esc(L(e.period)) + "</span></div>" +
         '<p class="exp-meta"><span>' + esc(L(e.meta)) + "</span>" + flag + "</p>" +
         '<ul class="dots">' + L(e.points).map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>" +
-        stackList(e.tags) + "</article>";
+        stackList(e.tags.slice(0, 3)) + "</article>";
     }).join("");
     stagger(box);
   }
@@ -355,7 +335,7 @@
 
   /* ---------- Arranque ---------- */
   function renderAll(isUpdate) {
-    renderServices(); renderPipeline(); renderProjects(); renderProcess(); renderExperience(); renderFaq();
+    renderServices(); renderFlows(); renderProjects(); renderProcess(); renderExperience(); renderFaq();
     renderSkills(); renderContact();
     if (isUpdate) { $$("[data-reveal]").forEach(function (el) { el.classList.add("is-in"); }); }
     else observeReveal(document);
@@ -377,7 +357,6 @@
     });
     initMenu();
     applyStatic(); renderAll(false);
-    initFlow();
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
