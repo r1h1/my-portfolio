@@ -533,7 +533,7 @@ window.DR = {
       },
       tagline: { es: "Todo el viaje en una app", en: "The whole trip in one app" },
       stack: ["JavaScript", "iOS", "Android", "PWA"],
-      img: { es: "assets/img/tinitravel-es-v2", en: "assets/img/tinitravel-en-v2" }
+      img: { es: "assets/img/tinitravel-es-v3", en: "assets/img/tinitravel-en-v3" }
     },
     {
       id: "utzscan",
