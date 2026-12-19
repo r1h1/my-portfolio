@@ -525,11 +525,11 @@ window.DR = {
     {
       id: "tinitravel",
       name: "TiniTravel",
-      kind: { es: "App de viajes · De pago", en: "Travel app · Paid" },
+      kind: { es: "App de viajes · Con anuncios", en: "Travel app · Ad-supported" },
       start: 2026, period: "2026",
       desc: {
-        es: "Importa tus boletos, arma el itinerario y sigue los vuelos en vivo. Pago único.",
-        en: "Imports your tickets, builds the itinerary, and tracks flights live. One-time purchase."
+        es: "Importa tus boletos, arma el itinerario y sigue los vuelos en vivo. Descarga sin costo; quita los anuncios con un pago único de US$9.99.",
+        en: "Imports your tickets, builds the itinerary, and tracks flights live. No-cost download; remove ads with a one-time US$9.99 purchase."
       },
       tagline: { es: "Todo el viaje en una app", en: "The whole trip in one app" },
       stack: ["JavaScript", "iOS", "Android", "PWA"],
