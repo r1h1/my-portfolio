@@ -528,8 +528,8 @@ window.DR = {
       kind: { es: "App de viajes · Con anuncios", en: "Travel app · Ad-supported" },
       start: 2026, period: "2026",
       desc: {
-        es: "Importa tus boletos, arma el itinerario y sigue los vuelos en vivo. Descarga sin costo; quita los anuncios con un pago único de US$9.99.",
-        en: "Imports your tickets, builds the itinerary, and tracks flights live. No-cost download; remove ads with a one-time US$9.99 purchase."
+        es: "Importa tus boletos, arma el itinerario, sigue los vuelos en vivo y edita los videos del viaje con textos que mueves con el dedo. Descarga sin costo; quita los anuncios con un pago único de US$9.99.",
+        en: "Imports your tickets, builds the itinerary, tracks flights live, and edits trip videos with text you move with your finger. No-cost download; remove ads with a one-time US$9.99 purchase."
       },
       tagline: { es: "Todo el viaje en una app", en: "The whole trip in one app" },
       stack: ["JavaScript", "iOS", "Android", "PWA"],
@@ -541,12 +541,25 @@ window.DR = {
       kind: { es: "Productividad · PDF", en: "Productivity · PDF" },
       start: 2026, period: "2026",
       desc: {
-        es: "Escanea, firma y protege PDF en el teléfono, sin subir archivos a internet.",
-        en: "Scan, sign, and protect PDFs on your phone, without uploading files."
+        es: "Escanea, firma y protege PDF en el teléfono, sin subir archivos a internet. En 7 idiomas; US$5.99 en pago único, sin suscripción.",
+        en: "Scan, sign, and protect PDFs on your phone, without uploading files. In 7 languages; US$5.99 one-time, no subscription."
       },
       tagline: { es: "Escanea y firma en el teléfono", en: "Scan and sign on your phone" },
       stack: ["JavaScript", "pdf.js", "iOS", "Android"],
       img: { es: "assets/img/utzscan-es", en: "assets/img/utzscan-en" }
+    },
+    {
+      id: "donherrera",
+      name: "Don Herrera®",
+      kind: { es: "Sitio web · Marca de café", en: "Website · Coffee brand" },
+      start: 2026, period: "2026",
+      desc: {
+        es: "Sitio de venta para un café de finca de Santa Rosa, Guatemala: pedidos por WhatsApp, español e inglés automático y la etiqueta de la bolsa en la página.",
+        en: "Sales site for a farm coffee from Santa Rosa, Guatemala: WhatsApp orders, automatic Spanish and English, and the bag label on the page."
+      },
+      tagline: { es: "Café de altura, directo de la finca", en: "High-altitude coffee, straight from the farm" },
+      stack: ["HTML", "CSS", "JavaScript", "SEO"],
+      img: "assets/img/donherrera"
     },
     {
       id: "soundto", personal: true,
