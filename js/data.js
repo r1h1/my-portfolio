@@ -537,12 +537,12 @@ window.DR = {
     },
     {
       id: "utzscan",
-      name: "UtzScan",
+      name: "ETScan",
       kind: { es: "Productividad · PDF", en: "Productivity · PDF" },
       start: 2026, period: "2026",
       desc: {
-        es: "Escanea, firma y protege PDF en el teléfono, sin subir archivos a internet. En 7 idiomas; US$5.99 en pago único, sin suscripción.",
-        en: "Scan, sign, and protect PDFs on your phone, without uploading files. In 7 languages; US$5.99 one-time, no subscription."
+        es: "Escanea, firma y protege PDF en el teléfono, sin subir archivos a internet. En 7 idiomas. Descarga sin costo; quita los anuncios con un pago único de US$5.99.",
+        en: "Scan, sign, and protect PDFs on your phone, without uploading files. In 7 languages. No-cost download; remove ads with a one-time US$5.99 purchase."
       },
       tagline: { es: "Escanea y firma en el teléfono", en: "Scan and sign on your phone" },
       stack: ["JavaScript", "pdf.js", "iOS", "Android"],
