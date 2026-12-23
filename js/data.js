@@ -106,7 +106,7 @@ window.DR = {
       "how.qa.in": "Requisito o historia",
       "how.qa.ag": "12 agentes: analizan, escriben los casos, ejecutan E2E con Playwright y juntan evidencia",
       "how.qa.out": "Casos, ejecución y evidencia",
-      "how.qa.rep": "Jira o Zephyr, con un bug por hallazgo",
+      "how.qa.rep": "Casos en Zephyr y un bug en Jira por hallazgo",
       "how.sec.name": "Pentesting y seguridad",
       "how.sec.in": "Código o app en un ambiente controlado",
       "how.sec.ag": "Modelan amenazas, revisan el código, atacan web y APIs y validan cada hallazgo",
@@ -180,7 +180,7 @@ window.DR = {
       "dev.par": "En paralelo, sobre el mismo cambio",
       "flows.title": "O elige un flujo",
       "incl.title": "Incluido en todos los flujos",
-      "incl.note": "El consumo de IA va aparte, con estimado antes de empezar. Funciona con Claude Pro; para el máximo rendimiento, con Max.",
+      "incl.note": "El consumo de IA va aparte, con estimado antes de empezar. Los flujos corren con Claude Pro; el plan Max solo hace falta para cargas grandes.",
       "dev.n1": "Requisito",
       "dev.n2": "Código",
       "dev.n3": "QA",
@@ -284,7 +284,7 @@ window.DR = {
       "how.qa.in": "Requirement or story",
       "how.qa.ag": "12 agents: analyze, write the cases, run Playwright E2E, and collect evidence",
       "how.qa.out": "Cases, runs, and evidence",
-      "how.qa.rep": "Jira or Zephyr, one bug per finding",
+      "how.qa.rep": "Cases in Zephyr and one Jira bug per finding",
       "how.sec.name": "Pentesting and security",
       "how.sec.in": "Code or app in a controlled environment",
       "how.sec.ag": "Model threats, review the code, attack web and APIs, and validate each finding",
@@ -358,7 +358,7 @@ window.DR = {
       "dev.par": "In parallel, on the same change",
       "flows.title": "Or pick one workflow",
       "incl.title": "Included in every workflow",
-      "incl.note": "AI usage is billed separately, with an estimate before we start. It works with Claude Pro; for top performance, with Max.",
+      "incl.note": "AI usage is billed separately, with an estimate before we start. The workflows run on Claude Pro; you only need Max for heavy workloads.",
       "dev.n1": "Requirement",
       "dev.n2": "Code",
       "dev.n3": "QA",
@@ -456,7 +456,7 @@ window.DR = {
 
   /* ---------- Preguntas frecuentes ---------- */
   faq: [
-    { q: { es: "¿Mis datos quedan seguros con IA?", en: "Is my data safe with AI?" }, a: { es: "Uso la API comercial de Claude (Anthropic), que por defecto no entrena con tus datos. Cada agente ve solo lo que necesita.", en: "I use Claude's commercial API (Anthropic), which by default doesn't train on your data. Each agent sees only what it needs." } },
+    { q: { es: "¿Mis datos quedan seguros con IA?", en: "Is my data safe with AI?" }, a: { es: "Sí. Con la API o los planes Team y Enterprise de Claude (Anthropic), tus datos no se usan para entrenar por defecto. En Pro y Max depende del ajuste de privacidad de la cuenta, y lo dejamos revisado antes de empezar. Cada agente ve solo lo que necesita.", en: "Yes. With the API or the Team and Enterprise plans of Claude (Anthropic), your data isn't used for training by default. On Pro and Max it depends on the account's privacy setting, which we check before we start. Each agent sees only what it needs." } },
     { q: { es: "¿Qué pago después del piloto?", en: "What do I pay after the pilot?" }, a: { es: "Nada obligatorio: el mantenimiento mensual es opcional y te entrego todo documentado.", en: "Nothing required: monthly maintenance is optional and everything is handed over documented." } },
     { q: { es: "¿Trabajas con empresas fuera de Guatemala?", en: "Do you work with companies outside Guatemala?" }, a: { es: "Sí, en remoto, en español o en inglés. Cobro en dólares o en quetzales.", en: "Yes, remotely, in English or Spanish. I invoice in US dollars or quetzales." } },
     { q: { es: "¿Y si ya usamos otro proveedor de IA?", en: "What if we already use another AI provider?" }, a: { es: "Me adapto. Trabajo sobre todo con Claude, pero también con OpenAI y otros modelos.", en: "I adapt. I mostly work with Claude, but also with OpenAI and other models." } },
@@ -479,8 +479,8 @@ window.DR = {
       { price: "flowResearch", name: { es: "Investigación de producto", en: "Product research" }, tag: "Discovery", desc: { es: "Entrevistas, competencia y prioridades.", en: "Interviews, competitors, and priorities." } }
     ],
     incl: {
-      es: ["Cada hallazgo abre su bug con evidencia en Jira, Zephyr, Bitbucket o GitHub: requisito, prueba, bug y corrección quedan enlazados", "Reportes de avance y de calidad", "Se adapta a Scrum, Kanban o cascada", "Revisión humana en ambientes controlados"],
-      en: ["Every finding opens its own bug with evidence in Jira, Zephyr, Bitbucket, or GitHub: requirement, test, bug, and fix stay linked", "Progress and quality reports", "Fits Scrum, Kanban, or waterfall", "Human review in controlled environments"]
+      es: ["Cada hallazgo abre su bug con evidencia en Jira o GitHub, enlazado al requisito, al caso en Zephyr y a la corrección en GitHub o Bitbucket", "Reportes de avance y de calidad", "Se adapta a Scrum, Kanban o cascada", "Revisión humana en ambientes controlados"],
+      en: ["Every finding opens its own bug with evidence in Jira or GitHub, linked to the requirement, the Zephyr test case, and the fix in GitHub or Bitbucket", "Progress and quality reports", "Fits Scrum, Kanban, or waterfall", "Human review in controlled environments"]
     }
   },
 
@@ -607,7 +607,7 @@ window.DR = {
       kind: { es: "Backend · API REST", en: "Backend · REST API" },
       start: 2025, period: "2025",
       desc: {
-        es: "Pedidos, pagos y cola de prioridad de cocina, con JWT y contraseñas cifradas con BCrypt.",
+        es: "Pedidos, pagos y cola de prioridad de cocina, con JWT y contraseñas protegidas con BCrypt.",
         en: "Orders, payments, and a kitchen priority queue, with JWT and BCrypt-hashed passwords."
       },
       stack: ["C# .NET", "SQL Server", "JWT"],
@@ -620,7 +620,7 @@ window.DR = {
     {
       company: "Osigu", role: "QA Engineer II | SDET", current: true,
       meta: { es: "Healthtech · Remoto", en: "Healthtech · Remote" },
-      problem: { es: "El equipo de QA necesitaba trabajo autónomo y generar casos de prueba más rápido.", en: "The QA team needed autonomous work and faster test case generation." },
+      problem: { es: "El equipo de QA necesitaba avanzar con más autonomía y crear casos de prueba más rápido.", en: "The QA team needed more autonomy and a faster way to create test cases." },
       did: { es: "Implementé pipelines de IA que trabajan solos y generan los casos de prueba.", en: "I built AI pipelines that work on their own and generate the test cases." },
       how: { es: "Creé Osigu QA Studio, app para Windows y Linux que gestiona el trabajo del equipo y ejecuta los pipelines de forma visual.", en: "I built Osigu QA Studio, a Windows and Linux app that manages the team's work and runs the pipelines visually." },
       tags: ["Playwright", "Claude", "AWS"]
@@ -628,7 +628,7 @@ window.DR = {
     {
       company: "Bowtie Tech", role: "QA Engineer",
       meta: { es: "Fintech · Único QA · Remoto", en: "Fintech · Sole QA · Remote" },
-      problem: { es: "No había procesos de QA y la app estaba muy mal.", en: "There was no QA process and the app was in bad shape." },
+      problem: { es: "No había procesos de QA y la app fallaba mucho.", en: "There was no QA process and the app failed often." },
       did: { es: "Implementé el control de calidad completo, con QA de hardware y pruebas en vivo.", en: "I set up full quality control, including hardware QA and live testing." },
       how: { es: "Los errores bajaron de 90 % a 35 %, y ese 35 % era ajeno al software: teléfonos de baja calidad o mala señal en sótanos.", en: "Errors dropped from 90% to 35%, and that 35% was outside the software: low-end phones or poor signal in basements." },
       tags: ["Cypress", "Postman", "Mobile"]
