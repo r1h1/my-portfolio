@@ -507,7 +507,7 @@ window.DR = {
         en: ["AI voice assistant that recommends what to watch", "Works with the TV remote, even on 2018 TVs", "Automated tests before every release"]
       },
       stack: ["JavaScript", "PWA", "Android TV", "Electron", "Swift", "Playwright"],
-      img: "assets/img/tatocine", imgMobile: "assets/img/tatocine-mobile-300"
+      img: "assets/img/tatocine-v2", imgMobile: "assets/img/tatocine-mobile-v2-300"
     },
     {
       id: "tutuqui",
@@ -520,7 +520,7 @@ window.DR = {
       },
       tagline: { es: "Tu dinero, claro y al día", en: "Your money, clear and up to date" },
       stack: ["React Native", "TypeScript", "Node.js", "PostgreSQL"],
-      img: { es: "assets/img/tutuqui-es", en: "assets/img/tutuqui-en" }
+      img: { es: "assets/img/tutuqui-es-v2", en: "assets/img/tutuqui-en-v2" }
     },
     {
       id: "tinitravel",
@@ -528,12 +528,12 @@ window.DR = {
       kind: { es: "App de viajes · Con anuncios", en: "Travel app · Ad-supported" },
       start: 2026, period: "2026",
       desc: {
-        es: "Importa tus boletos, arma el itinerario, sigue los vuelos en vivo y edita los videos del viaje con textos que mueves con el dedo. Descarga sin costo; quita los anuncios con un pago único de US$9.99.",
-        en: "Imports your tickets, builds the itinerary, tracks flights live, and edits trip videos with text you move with your finger. No-cost download; remove ads with a one-time US$9.99 purchase."
+        es: "Importa tus boletos, arma el itinerario, sigue los vuelos en vivo, planea en grupo y arma los videos y el resumen de tus viajes. Descarga sin costo; con TiniTravel Pro (pago único de US$9.99) quitas los anuncios y la usas sin internet.",
+        en: "Imports your tickets, builds the itinerary, tracks flights live, plans group trips, and builds your travel videos and recap. No-cost download; TiniTravel Pro (one-time US$9.99) removes ads and works offline."
       },
       tagline: { es: "Todo el viaje en una app", en: "The whole trip in one app" },
       stack: ["JavaScript", "iOS", "Android", "PWA"],
-      img: { es: "assets/img/tinitravel-es-v3", en: "assets/img/tinitravel-en-v3" }
+      img: { es: "assets/img/tinitravel-es-v4", en: "assets/img/tinitravel-en-v4" }
     },
     {
       id: "utzscan",
@@ -541,12 +541,12 @@ window.DR = {
       kind: { es: "Productividad · PDF", en: "Productivity · PDF" },
       start: 2026, period: "2026",
       desc: {
-        es: "Escanea, firma y protege PDF en el teléfono, sin subir archivos a internet. En 7 idiomas. Descarga sin costo; quita los anuncios con un pago único de US$5.99.",
-        en: "Scan, sign, and protect PDFs on your phone, without uploading files. In 7 languages. No-cost download; remove ads with a one-time US$5.99 purchase."
+        es: "Escanea, firma, edita, comprime y protege PDF en el teléfono, sin subir archivos a internet. En 7 idiomas. Descarga sin costo; con ETScan Pro (pago único de US$5.99) quitas los anuncios y la usas sin internet.",
+        en: "Scan, sign, edit, compress, and protect PDFs on your phone, without uploading files. In 7 languages. No-cost download; ETScan Pro (one-time US$5.99) removes ads and works offline."
       },
       tagline: { es: "Escanea y firma en el teléfono", en: "Scan and sign on your phone" },
       stack: ["JavaScript", "pdf.js", "iOS", "Android"],
-      img: { es: "assets/img/utzscan-es", en: "assets/img/utzscan-en" }
+      img: { es: "assets/img/etscan-es", en: "assets/img/etscan-en" }
     },
     {
       id: "donherrera",
@@ -554,12 +554,12 @@ window.DR = {
       kind: { es: "Sitio web · Marca de café", en: "Website · Coffee brand" },
       start: 2026, period: "2026",
       desc: {
-        es: "Sitio de venta para un café de finca de Santa Rosa, Guatemala: pedidos por WhatsApp, español e inglés automático y la etiqueta de la bolsa en la página.",
-        en: "Sales site for a farm coffee from Santa Rosa, Guatemala: WhatsApp orders, automatic Spanish and English, and the bag label on the page."
+        es: "Sitio de venta para un café de finca de Santa Rosa, Guatemala: pedidos por WhatsApp, español e inglés automático y una página para ver el lote de cada bolsa.",
+        en: "Sales site for a farm coffee from Santa Rosa, Guatemala: WhatsApp orders, automatic Spanish and English, and a page to look up the batch of each bag."
       },
       tagline: { es: "Café de altura, directo de la finca", en: "High-altitude coffee, straight from the farm" },
       stack: ["HTML", "CSS", "JavaScript", "SEO"],
-      img: "assets/img/donherrera"
+      img: "assets/img/donherrera-v2"
     },
     {
       id: "soundto", personal: true,
@@ -572,7 +572,7 @@ window.DR = {
       },
       tagline: { es: "Su propio servidor, dentro del teléfono", en: "Its own server, inside the phone" },
       stack: ["Python", "Flask", "Swift", "Kotlin", "JavaScript"],
-      img: "assets/img/soundto"
+      img: "assets/img/soundto-v2"
     },
     {
       id: "tatotv",
@@ -585,7 +585,7 @@ window.DR = {
         en: "Live schedule for 12 sports, with scores and local times, on the web and Android TV."
       },
       stack: ["JavaScript", "Vercel Edge", "HLS.js", "PWA"],
-      img: "assets/img/tatotv"
+      img: "assets/img/endertv"
     },
     {
       id: "tickets",
