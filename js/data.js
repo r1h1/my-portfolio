@@ -19,8 +19,8 @@ window.DR = {
       "nav.process": "Proceso",
       "nav.faq": "Preguntas",
       "hero.role": "Automatizaciones con IA, apps y sistemas para tu negocio",
-      "services.lead": "Precios desde. Antes de empezar te confirmo un precio cerrado por escrito.",
-      "services.from": "Desde",
+      "services.lead": "Precios fijos por el alcance descrito. Te lo confirmo por escrito antes de empezar.",
+      "services.from": "Precio fijo",
       "services.time": "Entrega",
       "services.month": "/ mes",
       "services.monthly": "Mantenimiento mensual (opcional)",
@@ -146,7 +146,7 @@ window.DR = {
 
       "contact.kicker": "Contacto",
       "contact.title": "Cuéntame qué te quita tiempo",
-      "contact.lead": "Te respondo yo, normalmente el mismo día, con un precio de referencia.",
+      "contact.lead": "Te respondo yo, normalmente el mismo día, con el precio de tu proyecto.",
       "contact.wa": "Escribir por WhatsApp",
       "contact.mail": "Enviar correo",
       "contact.cv": "Descargar CV",
@@ -197,8 +197,8 @@ window.DR = {
       "nav.process": "Process",
       "nav.faq": "FAQ",
       "hero.role": "AI automations, apps, and systems for your business",
-      "services.lead": "Starting prices. I confirm a fixed price in writing before we start.",
-      "services.from": "From",
+      "services.lead": "Fixed prices for the scope described. I confirm it in writing before we start.",
+      "services.from": "Fixed price",
       "services.time": "Delivery",
       "services.month": "/ month",
       "services.monthly": "Monthly maintenance (optional)",
@@ -324,7 +324,7 @@ window.DR = {
 
       "contact.kicker": "Contact",
       "contact.title": "Tell me what's eating your time",
-      "contact.lead": "I reply myself, usually the same day, with a starting price.",
+      "contact.lead": "I reply myself, usually the same day, with the price for your project.",
       "contact.wa": "Message on WhatsApp",
       "contact.mail": "Send an email",
       "contact.cv": "Download CV (Spanish)",
@@ -375,22 +375,22 @@ window.DR = {
    * Para cambiar un precio, cambia solo el número.  */
   pricing: {
     usdRate: 7.7,
-    aiPilot: 7000,
-    aiArea: 12000,
-    aiMonthly: 1500,
-    web: 3900,
-    automation: 2500,
-    system: 8900,
-    app: 18000,
-    business: 1200,
-    flowAll: 10000,
-    flowDev: 2500,
-    flowQa: 2500,
-    flowSec: 2500,
-    flowProduct: 2500,
-    flowDesign: 2500,
-    flowAgile: 2500,
-    flowResearch: 2500
+    aiPilot: 4500,
+    aiArea: 8000,
+    aiMonthly: 900,
+    web: 2900,
+    automation: 1800,
+    system: 6900,
+    app: 12000,
+    business: 900,
+    flowAll: 7000,
+    flowDev: 1500,
+    flowQa: 1500,
+    flowSec: 1500,
+    flowProduct: 1500,
+    flowDesign: 1500,
+    flowAgile: 1500,
+    flowResearch: 1500
   },
 
   /* ---------- Paquetes de servicios ---------- */
@@ -507,7 +507,7 @@ window.DR = {
         en: ["AI voice assistant that recommends what to watch", "Works with the TV remote, even on 2018 TVs", "Automated tests before every release"]
       },
       stack: ["JavaScript", "PWA", "Android TV", "Electron", "Swift", "Playwright"],
-      img: "assets/img/tatocine-v2", imgMobile: "assets/img/tatocine-mobile-v2-300"
+      img: "assets/img/tatocine-v3", imgMobile: "assets/img/tatocine-mobile-v3-300"
     },
     {
       id: "tutuqui",
@@ -520,7 +520,7 @@ window.DR = {
       },
       tagline: { es: "Tu dinero, claro y al día", en: "Your money, clear and up to date" },
       stack: ["React Native", "TypeScript", "Node.js", "PostgreSQL"],
-      img: { es: "assets/img/tutuqui-es-v2", en: "assets/img/tutuqui-en-v2" }
+      img: { es: "assets/img/tutuqui-es-v3", en: "assets/img/tutuqui-en-v3" }
     },
     {
       id: "tinitravel",
@@ -533,7 +533,7 @@ window.DR = {
       },
       tagline: { es: "Todo el viaje en una app", en: "The whole trip in one app" },
       stack: ["JavaScript", "iOS", "Android", "PWA"],
-      img: { es: "assets/img/tinitravel-es-v4", en: "assets/img/tinitravel-en-v4" }
+      img: { es: "assets/img/tinitravel-es-v5", en: "assets/img/tinitravel-en-v5" }
     },
     {
       id: "utzscan",
@@ -546,7 +546,7 @@ window.DR = {
       },
       tagline: { es: "Escanea y firma en el teléfono", en: "Scan and sign on your phone" },
       stack: ["JavaScript", "pdf.js", "iOS", "Android"],
-      img: { es: "assets/img/etscan-es", en: "assets/img/etscan-en" }
+      img: { es: "assets/img/etscan-es-v2", en: "assets/img/etscan-en-v2" }
     },
     {
       id: "donherrera",
@@ -559,7 +559,7 @@ window.DR = {
       },
       tagline: { es: "Café de altura, directo de la finca", en: "High-altitude coffee, straight from the farm" },
       stack: ["HTML", "CSS", "JavaScript", "SEO"],
-      img: "assets/img/donherrera-v2"
+      img: "assets/img/donherrera-v3"
     },
     {
       id: "soundto", personal: true,
@@ -572,7 +572,7 @@ window.DR = {
       },
       tagline: { es: "Su propio servidor, dentro del teléfono", en: "Its own server, inside the phone" },
       stack: ["Python", "Flask", "Swift", "Kotlin", "JavaScript"],
-      img: "assets/img/soundto-v2"
+      img: "assets/img/soundto-v3"
     },
     {
       id: "tatotv",
@@ -585,7 +585,7 @@ window.DR = {
         en: "Live schedule for 12 sports, with scores and local times, on the web and Android TV."
       },
       stack: ["JavaScript", "Vercel Edge", "HLS.js", "PWA"],
-      img: "assets/img/endertv"
+      img: "assets/img/endertv-v2"
     },
     {
       id: "tickets",
