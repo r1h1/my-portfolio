@@ -520,7 +520,7 @@ window.DR = {
       },
       tagline: { es: "Tu dinero, claro y al día", en: "Your money, clear and up to date" },
       stack: ["React Native", "TypeScript", "Node.js", "PostgreSQL"],
-      img: { es: "assets/img/tutuqui-es-v3", en: "assets/img/tutuqui-en-v3" }
+      img: { es: "assets/img/tutuqui-es-v4", en: "assets/img/tutuqui-en-v4" }
     },
     {
       id: "tinitravel",
@@ -533,7 +533,7 @@ window.DR = {
       },
       tagline: { es: "Todo el viaje en una app", en: "The whole trip in one app" },
       stack: ["JavaScript", "iOS", "Android", "PWA"],
-      img: { es: "assets/img/tinitravel-es-v5", en: "assets/img/tinitravel-en-v5" }
+      img: { es: "assets/img/tinitravel-es-v6", en: "assets/img/tinitravel-en-v6" }
     },
     {
       id: "utzscan",
@@ -546,7 +546,7 @@ window.DR = {
       },
       tagline: { es: "Escanea y firma en el teléfono", en: "Scan and sign on your phone" },
       stack: ["JavaScript", "pdf.js", "iOS", "Android"],
-      img: { es: "assets/img/etscan-es-v2", en: "assets/img/etscan-en-v2" }
+      img: { es: "assets/img/etscan-es-v3", en: "assets/img/etscan-en-v3" }
     },
     {
       id: "donherrera",
@@ -572,7 +572,7 @@ window.DR = {
       },
       tagline: { es: "Su propio servidor, dentro del teléfono", en: "Its own server, inside the phone" },
       stack: ["Python", "Flask", "Swift", "Kotlin", "JavaScript"],
-      img: "assets/img/soundto-v3"
+      img: "assets/img/soundto-v4"
     },
     {
       id: "tatotv",
